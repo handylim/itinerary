@@ -1,0 +1,46 @@
+# Publishes this repository with GitHub Pages: https://handylim.github.io/itinerary/
+# Every push to master builds the site again: the trip folder and the city-centre map (without the sources and the test notes),
+# plus index.html, which links to everything. Settings > Pages has "Source: GitHub Actions".
+name: Publish to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Gather the pages (the sources, the test notes and git's own files stay out)
+        run: |
+          mkdir -p site
+          rsync -a --exclude .git --exclude .github --exclude .DS_Store --exclude _src --exclude _tests ./ site/
+          touch site/.nojekyll
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html prefix="og: http://ogp.me/ns#" lang="ja" prefix="og: http://ogp.me/ns#">
+	<head>
+<meta name="description" content="沖縄アウトレットモールあしびなーは、那覇空港から車で約15分。人気ブランドのアウトレット商品や沖縄土産、レストランが充実し、旅行の合間にも楽しめるショッピング＆観光スポットです。" />
+		<meta charset="UTF-8">
+		<title>あしびなーについて</title>
+		<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0">
+		<meta name="format-detection" content="telephone=no">
+		<meta name="robots" content="index,follow">
+		<!-- stylesheet -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.css">
+		<link rel="stylesheet" type="text/css" href="/css/fullcalendar.css">
+		<link rel="stylesheet" type="text/css" href="/css/common.css">
+		<link rel="stylesheet" type="text/css" href="/css/subpage.css">
+		<link rel="stylesheet" type="text/css" href="/css/shop.css">
+		<!-- javascript -->
+		<script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+		<script src="https://unpkg.com/swiper@8/swiper-bundle.js"></script>
+		<script src="/js/common.js"></script>
+		<!-- share -->
+		<meta content="沖縄アウトレットモールあしびなー" name="title">
+		<meta property="og:url" content="https://dorigin-www.ashibinaa.com/about.html" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="あしびなーについて" />
+		<meta property="og:description" content="沖縄アウトレットモールあしびなーは、那覇空港から車で約15分。人気ブランドのアウトレット商品や沖縄土産、レストランが充実し、旅行の合間にも楽しめるショッピング＆観光スポットです。" />
+		<meta property="og:image" content="http://www.ashibinaa.com/img/ogimage.jpg" />
+		<meta property="og:site_name" content="沖縄アウトレットモールあしびなー" />
+		<meta property="og:locale" content="ja_JP" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta property="fb:app_id" content="">
+		<!-- Google tag (gtag.js) --> 
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-299K3ZWVK5"></script> <script>   window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());   gtag('config', 'G-299K3ZWVK5'); </script>
+	</head>
+	<body>
+		
+				<div class="infobar" id="wcms_infobar" style="background-color: #ff0000; color: #ffffff; text-align: center; padding: 8px 16px; font-size: 14px; position: relative; z-index: 100; cursor: pointer;">
+					<a class="infobar_link" href="https://www.ashibinaa.com/news_detail.html?code=1616" style="color: #ffffff; display: block;">館内Wi-Fiサービス停止について</a>
+				</div>
+				<header>
+			<div class="header_box" id="header_box_main">
+				<div class="d-flex jc-b ai-s">
+					<input id="nav-input" type="checkbox" class="nav-unshown">
+					<h1 class="logo"><a href="/"><img src="/img/common/logo.png" /><img class="logo_text" src="/img/common/logo_svg.svg" /></a></h1>
+					<div class="d-flex hd_r">
+						<div class="bg_fff radius_100 hd_weather" id="weather-box">
+							<p class="weather_ttl">今日の天気</p>
+							<span class="weather_num"><img id="weather-icon" src="/img/common/icon_union.png" style="width:36px;height:36px;vertical-align:middle;"/><span id="weather-temp">--</span>℃</span>
+						</div>
+						<script>
+						(function(){
+							fetch('/api/weather.php').then(function(r){return r.json()}).then(function(d){
+								if(d.error) return;
+								var icon = document.getElementById('weather-icon');
+								var icon2 = document.getElementById('weather-icon-sp');
+								var temp = document.getElementById('weather-temp');
+								var temp2 = document.getElementById('weather-temp-sp');
+								if(icon) icon.src = 'https://openweathermap.org/img/wn/' + d.icon + '@2x.png';
+								if(icon2) icon2.src = 'https://openweathermap.org/img/wn/' + d.icon + '@2x.png';
+								if(temp) temp.textContent = d.temp;
+								if(temp2) temp2.textContent = d.temp;
+							}).catch(function(){});
+						})();
+						</script>
+						<!-- 言語切替 - Google翻訳連携 -->
+						<div id="google_translate_element" style="display:none;"></div>
+						<div class="bg_fff radius_100 hd_language notranslate" id="lang-selector" style="position:relative; cursor:pointer;">
+							<span class="language_box"><img class="language_flag" id="current-lang-flag" src="/img/common/icon_ja.png"/><span class="language_value" id="current-lang-label">JA</span><img class="icon_sub" src="/img/common/icon_sub.png"/></span>
+							<div class="lang_dropdown notranslate" id="lang-dropdown" style="display:none; position:absolute; top:100%; right:0; background:#fff; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.15); min-width:140px; z-index:100; overflow:hidden; margin-top:4px;">
+								<a href="javascript:void(0)" class="lang_option" data-lang="ja" style="display:flex; align-items:center; gap:8px; padding:10px 16px; text-decoration:none; color:#333; font-size:14px; font-weight:600; border-bottom:1px solid #eee;">
+									<img src="/img/common/icon_ja.png" style="width:20px;" />JA - 日本語
+								</a>
+								<a href="javascript:void(0)" class="lang_option" data-lang="en" style="display:flex; align-items:center; gap:8px; padding:10px 16px; text-decoration:none; color:#333; font-size:14px; font-weight:600; border-bottom:1px solid #eee;">
+									<img src="/img/common/icon_en.png" style="width:20px;" />EN - English
+								</a>
+								<a href="javascript:void(0)" class="lang_option" data-lang="zh-TW" style="display:flex; align-items:center; gap:8px; padding:10px 16px; text-decoration:none; color:#333; font-size:14px; font-weight:600; border-bottom:1px solid #eee;">
+									<img src="/img/common/icon_zh.png" style="width:20px;" />繁體中文
+								</a>
+								<a href="javascript:void(0)" class="lang_option" data-lang="zh-CN" style="display:flex; align-items:center; gap:8px; padding:10px 16px; text-decoration:none; color:#333; font-size:14px; font-weight:600; border-bottom:1px solid #eee;">
+									<img src="/img/common/icon_zh.png" style="width:20px;" />简体中文
+								</a>
+								<a href="javascript:void(0)" class="lang_option" data-lang="ko" style="display:flex; align-items:center; gap:8px; padding:10px 16px; text-decoration:none; color:#333; font-size:14px; font-weight:600;">
+									<img src="/img/common/icon_ko.png" style="width:20px;" />KO - 한국어
+								</a>
+							</div>
+						</div>
+						<script>
+						(function(){
+							/* Google翻訳のバナー・ツールバーを非表示 + 翻訳時のスタイル保持 */
+							var style = document.createElement('style');
+							style.textContent = '.goog-te-banner-frame, .skiptranslate { display: none !important; } body { top: 0 !important; }'
+								+ ' font[style] { color: inherit !important; font-size: inherit !important; font-family: inherit !important; }'
+								+ ' .translated-ltr font, .translated-rtl font { color: inherit !important; font-size: inherit !important; font-family: inherit !important; }'
+								+ ' .goog-text-highlight { background: none !important; box-shadow: none !important; }';
+							document.head.appendChild(style);
+
+							var selector = document.getElementById('lang-selector');
+							var dropdown = document.getElementById('lang-dropdown');
+							var langMap = {
+								'ja':    { label: 'JA', flag: '/img/common/icon_ja.png' },
+								'en':    { label: 'EN', flag: '/img/common/icon_en.png' },
+								'zh-TW': { label: '繁體', flag: '/img/common/icon_zh.png' },
+								'zh-CN': { label: '简体', flag: '/img/common/icon_zh.png' },
+								'ko':    { label: 'KO', flag: '/img/common/icon_ko.png' }
+							};
+
+							/* Google翻訳の言語切替 */
+							function fireChange(el) {
+								if (typeof Event === 'function') {
+									el.dispatchEvent(new Event('change', {bubbles: true}));
+								} else {
+									var evt = document.createEvent('HTMLEvents');
+									evt.initEvent('change', true, false);
+									el.dispatchEvent(evt);
+								}
+							}
+
+							function setGoogCookie(val) {
+								var domains = ['', location.hostname, '.' + location.hostname];
+								var h = location.hostname.split('.');
+								for (var i = 1; i < h.length; i++) domains.push('.' + h.slice(i).join('.'));
+								if (val) {
+									domains.forEach(function(d) {
+										var dm = d ? '; domain=' + d : '';
+										document.cookie = 'googtrans=' + val + '; path=/' + dm;
+									});
+								} else {
+									var exp = 'expires=Thu, 01 Jan 1970 00:00:00 UTC';
+									domains.forEach(function(d) {
+										var dm = d ? '; domain=' + d : '';
+										document.cookie = 'googtrans=; path=/' + dm + '; ' + exp;
+									});
+								}
+							}
+
+							function switchLang(lang) {
+								if (lang === 'ja') {
+									/* 翻訳解除 */
+									setGoogCookie('');
+									var sel = document.querySelector('.goog-te-combo');
+									if (sel) { sel.value = ''; fireChange(sel); }
+									updateUI('ja');
+									/* ハッシュ除去してリロード */
+									if (location.hash.indexOf('googtrans') >= 0) {
+										location.hash = '';
+									}
+									location.reload();
+									return;
+								}
+								/* Cookie + ハッシュ両方設定してリロード */
+								setGoogCookie('/ja/' + lang);
+								updateUI(lang);
+								var newUrl = location.pathname + location.search + '#googtrans(ja|' + lang + ')';
+								/* ハッシュ付きURLに遷移（ページリロードを強制） */
+								if (location.hash) {
+									location.replace(newUrl);
+									location.reload();
+								} else {
+									location.href = newUrl;
+									setTimeout(function(){ location.reload(); }, 100);
+								}
+							}
+
+							function updateUI(lang) {
+								var info = langMap[lang] || langMap['ja'];
+								var flag = document.getElementById('current-lang-flag');
+								var label = document.getElementById('current-lang-label');
+								if (flag) flag.src = info.flag;
+								if (label) label.textContent = info.label;
+							}
+
+							if (selector && dropdown) {
+								/* ドロップダウンの開閉 */
+								selector.addEventListener('click', function(e) {
+									e.stopPropagation();
+									dropdown.style.display = dropdown.style.display === 'none' ? 'block' : 'none';
+								});
+								document.addEventListener('click', function() {
+									dropdown.style.display = 'none';
+								});
+								/* 各言語のクリックイベント */
+								dropdown.querySelectorAll('.lang_option').forEach(function(link) {
+									link.addEventListener('click', function(e) {
+										e.preventDefault();
+										e.stopPropagation();
+										switchLang(this.getAttribute('data-lang'));
+										dropdown.style.display = 'none';
+									});
+								});
+								/* Cookieから現在の翻訳言語を復元 */
+								var m = document.cookie.match(/googtrans=\/ja\/([^\s;]+)/);
+								if (m && langMap[m[1]]) updateUI(m[1]);
+							}
+
+							/* Google翻訳スクリプトを非同期で読み込み */
+							window.googleTranslateElementInit = function() {
+								new google.translate.TranslateElement({
+									pageLanguage: 'ja',
+									autoDisplay: false
+								}, 'google_translate_element');
+							};
+							var s = document.createElement('script');
+							s.src = '//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+							s.async = true;
+							document.head.appendChild(s);
+						})();
+						</script>
+						<label id="nav-open" for="nav-input" class="menu-trigger">
+							<img class="open" src="/img/common/icon_menu.png" >
+							<img class="close" src="/img/common/icon_menu_close.png" >
+						</label>
+					</div>
+					<div class="full_menu">
+						<div class="full_menu_img"><img class="pc" src="/img/common/menu_left.jpg" /><img class="sp" src="/img/common/menu_left_sp.png" /></div>
+						<div class="full_menu_content">
+							<div class="full_menu_box">
+								<div class="full_menu_logo">
+									<div class="full_menu_logobox"><a href="/"><img src="/img/common/logo.png" /></a></div>
+									<h2>日本最南端の<br class="sp" />“リゾートアウトレットモール”<br />沖縄アウトレットモール あしびなー</h2>
+								</div>
+								<div class="pc">
+									<div class="menu_flex_3">
+										<div class="menu_item_3">
+											<a href="/floor-guide.html">
+												<img class="menu_icon" src="/img/common/icon_floor-guide.png" /><span>フロア<br class="sp" />ガイド</span>
+											</a>
+										</div>
+										<div class="menu_item_3">
+											<a href="/shop-guide.html">
+												<img class="menu_icon" src="/img/common/icon_shop-guide.png" /><span>ショップガイド</span>
+											</a>
+										</div>
+										<div class="menu_item_3">
+											<a href="/shop-news.html">
+												<img class="menu_icon" src="/img/common/icon_shop-news.png" /><span>ショップニュース</span>
+											</a>
+										</div>
+									</div>
+									<div class="menu_flex_4 mt-20">
+										<div class="menu_item_4">
+											<a href="/events.html">
+												<img class="menu_icon" src="/img/common/icon_event.png" /><span>イベント&<br />キャンペーン</span>
+											</a>
+										</div>
+										<div class="menu_item_4">
+											<a href="/page/access.html">
+												<img class="menu_icon" src="/img/common/icon_access.png" /><span>アクセス</span>
+											</a>
+										</div>
+										<div class="menu_item_4">
+											<a href="/page/services.html">
+												<img class="menu_icon" src="/img/common/icon_services.png" /><span>施設案内</span>
+											</a>
+										</div>
+										<div class="menu_item_4">
+											<a href="https://job-gear.net/ashibinaa/" target="_blank">
+												<img class="menu_icon" src="/img/common/icon_recuit.png" /><span>求人情報</span>
+											</a>
+										</div>
+									</div>
+									<div class="menu_link">
+										<a href="/about.html"><img class="menu_icon_sm" src="/img/common/icon_arrow.png" /><span>あしびなーについて</span></a>
+										<a href="/page/services.html#businessHours"><img class="menu_icon_sm" src="/img/common/icon_arrow.png" /><span>営業時間</span></a>
+										<a href="/enq-contactus.html"><img class="menu_icon_sm" src="/img/common/icon_arrow.png" /><span>お問い合わせ</span></a>
+										<a href="/enq-reservation.html"><img class="menu_icon_sm" src="/img/common/icon_arrow.png" /><span>団体バスの予約</span></a>
+									</div>
+								</div>
+								<div class="sp">
+									<div class="menu_flex_3">
+										<div class="menu_item_3">
+											<a href="/"><img class="menu_icon" src="/img/common/icon_home.png" /><span>ホーム</span></a>
+										</div>
+										<div class="menu_item_3">
+											<a href="/floor-guide.html">
+												<img class="menu_icon" src="/img/common/icon_floor-guide.png" /><span>フロア<br />ガイド</span>
+											</a>
+										</div>
+										<div class="menu_item_3">
+											<a href="/shop-guide.html">
+												<img class="menu_icon" src="/img/common/icon_shop-guide.png" /><span>ショップ<br />ガイド</span>
+											</a>
+										</div>
+										<div class="menu_item_3">
+											<a href="/shop-news.html">
+												<img class="menu_icon" src="/img/common/icon_shop-news.png" /><span>ショップ<br />ニュース</span>
+											</a>
+										</div>
+										<div class="menu_item_3">
+											<a href="/events.html">
+												<img class="menu_icon" src="/img/common/icon_event.png" /><span>イベント&<br />キャンペーン</span>
+											</a>
+										</div>
+										<div class="menu_item_3">
+											<a href="/page/access.html">
+												<img class="menu_icon" src="/img/common/icon_access.png" /><span>アクセス</span>
+											</a>
+										</div>
+										<div class="menu_item_3">
+											<a href="/page/services.html">
+												<img class="menu_icon" src="/img/common/icon_services.png" /><span>施設案内</span>
+											</a>
+										</div>
+										<div class="menu_item_3">
+											<a href="https://job-gear.net/ashibinaa/" target="_blank">
+												<img class="menu_icon" src="/img/common/icon_recuit.png" /><span>求人情報</span>
+											</a>
+										</div>
+										<div class="menu_item_3">
+											<a href="/page/services.html#businessHours">
+												<img class="menu_icon" src="/img/common/icon_time2.png" /><span>営業時間</span>
+											</a>
+										</div>
+									</div>
+									<div class="d-flex jc-b ai-s mt-20">
+										<div class="menu_link">
+											<a href="/about.html"><img class="menu_icon_sm" src="/img/common/icon_arrow.png" /><span>あしびなーについて</span></a>
+											<a href="/enq-contactus.html"><img class="menu_icon_sm" src="/img/common/icon_arrow.png" /><span>お問い合わせ</span></a>
+											<a href="/enq-reservation.html"><img class="menu_icon_sm" src="/img/common/icon_arrow.png" /><span>団体バスの予約</span></a>
+										</div>
+										<div class="bg_fff radius_100 hd_weather" id="weather-box-sp">
+											<p class="weather_ttl">今日の天気</p>
+											<span class="weather_num"><img id="weather-icon-sp" src="/img/common/icon_union.png" style="width:15px;height:15px;vertical-align:middle;"/><span id="weather-temp-sp">--</span>℃</span>
+										</div>
+									</div>
+								</div>
+								<div class="menu_share">
+									<a target="_blank" href="https://www.instagram.com/ashibinaa_outlet"><img class="menu_icon_share" src="/img/common/icon_ins.png" /></a>
+									<a target="_blank" href="https://www.facebook.com/ashibinaa"><img class="menu_icon_share" src="/img/common/icon_f.png" /></a>
+									<a target="_blank" href="https://twitter.com/ashibinaa_oki"><img class="menu_icon_share" src="/img/common/icon_x.png" /></a>
+									<a target="_blank" href="https://line.me/R/ti/p/@960yykuv"><img class="menu_icon_share" src="/img/common/icon_line.png" /></a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+		<script>
+		(function(){
+			var bar = document.getElementById('wcms_infobar');
+			var header = document.querySelector('header');
+			var main = document.querySelector('main');
+			if(bar && header){
+				function adjust(){
+					var h = bar.offsetHeight + 'px';
+					header.style.top = h;
+					if(main) main.style.marginTop = h;
+				}
+				adjust();
+				window.addEventListener('resize', adjust);
+
+				/* インフォバーのクリック・カーソルがKV等に遮られる場合の対策 */
+				var link = bar.querySelector('a');
+				document.addEventListener('click', function(e){
+					var rect = bar.getBoundingClientRect();
+					if(e.clientY >= rect.top && e.clientY <= rect.bottom){
+						if(link && link.href){
+							e.preventDefault();
+							e.stopPropagation();
+							window.location.href = link.href;
+						}
+					}
+				}, true);
+				document.addEventListener('mousemove', function(e){
+					var rect = bar.getBoundingClientRect();
+					var over = (e.clientY >= rect.top && e.clientY <= rect.bottom);
+					document.body.style.cursor = over ? 'pointer' : '';
+				});
+			}
+		})();
+		</script><style type="text/css">
+	.sec_guide {
+		position: relative;
+		margin-top: -80px;
+	}
+</style>
+<div class="sub-kv about_subkv">
+	<div class="about_subkv_bg"><img src="img/about/kv.jpg" /></div>
+	<div class="about_subkv_cont">
+		<div class="inner">
+			<div class="sub-ttl">
+				<h2>ABOUT ASHIBINAA</h2>
+				<h3>あしびなーについて</h3>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="breadcrumb">
+	<div class="inner">
+		<div class="breadcrumb_box"><a href="/">HOME </a> / <span>あしびなーについて</span></div>
+	</div>
+</div>
+<div class="sec_about overflow_hidden">
+	<div class="sec_about_bg sec_about_bg1"><img src="img/common/bg_01.png" /></div>
+	<div class="bg_linear bg_linear_bgimg sub_about_content">
+		<div class="inner">
+			<div class="sub_about_1">
+				<div class="d-flex jc-c about_flex about_flex_1">
+					<div class="about_flex_text">
+						<h2>世界有数のリゾート地、<br />沖縄から発信。<br />新しいリゾートのかたち。</h2>
+						<div class="about_text">
+							<p>眩しい太陽と、コーラルブルーの美しい海に縁どられた琉球の島々。</p>
+							<p>大自然の神秘と独特の歴史が織りなす、エネルギッシュな南海の楽園、沖縄。</p>
+							<p> </p>
+							<p>豊かな自然と歴史、そして文化に彩られたこのリゾート空間にふさわしく、<br class="pc" />モダンな街並みには好感度の世界的ブランドアイテムが驚きの価格で溢れています。
+							</p>
+							<p>ショッピング、リゾート、全ての魅力を包み込む「あしびなー」から、<br class="pc" />沖縄の新しい楽しみかたを提案します。</p>
+						</div>
+					</div>
+					<div class="about_flex_img"><img src="img/about/img01.png" /></div>
+				</div>
+			</div>
+			<div class="sub_about_2">
+				<div class="d-flex jc-c about_flex about_flex_2">
+					<div class="about_flex_img about_flex_img2">
+						<div class="radius_10 overflow_hidden"><img src="img/about/img02.jpg" /></div><img
+							class="about_flex_icon" src="img/about/iocn_04.png" />
+					</div>
+					<div class="about_flex_text">
+						<h3 class="en">Location＆Shopping</h3>
+						<div class="about_text">
+							<p>エメラルドグリーンの海を望む絶好のロケーションに建つ、<br class="pc" />ギリシャ風建築様式のアウトレットモール。</p>
+							<p>古代ギリシャ建築を現代風にアレンジし、沖縄独特の意匠を取り入れた空間が広がります。</p>
+							<p> </p>
+							<p>広大な敷地内には、日本初上陸ブランドを含む約100の人気ブランドが集結。</p>
+							<p>高級ブランドからカジュアルウェア、スポーツウェア、ファッション雑貨、沖縄土産まで、<br class="pc" />アウトレットならではのリーズナブルな価格でショッピングをお楽しみいただけます。</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="sub_about_3">
+				<div class="spot_ttl">
+					<h2>“ASHIBINAA” SPOT</h2>
+				</div>
+				<div class="bg_fff spot_box">
+					<div class="d-flex jc-c about_flex about_flex_3">
+						<div class="about_flex_text">
+							<h3>あしびなー広場</h3>
+							<div class="about_text">
+								<p>シーサーが出迎える「あしびなー」広場は、さまざまなイベントが開催され、多くの人が集い楽しむ場所です。「あしびなー」とは、老若男女が集まり交流する神前の場を意味し、古くから沖縄で「遊ぶ庭」として親しまれてきた言葉で、かつては村ごとに存在したと言われています。</p>
+								<p> </p>
+								<p>「沖縄アウトレットモールあしびなー」は、そんな現代の“遊ぶ庭”をイメージして誕生しました。沖縄をはじめとする多彩な文化に触れられるイベントなど、ショッピングだけでなくエンターテインメントもお楽しみいただけます。</p>
+							</div>
+						</div>
+						<div class="about_flex_img radius_10 overflow_hidden"><img src="img/about/about_spot01.jpg" /></div>
+					</div>
+				</div>
+				
+				<div class="bg_fff spot_box">
+					<div class="d-flex jc-c about_flex about_flex_3">
+						<div class="about_flex_text">
+							<h3>GREEN TERRACE</h3>
+							<div class="about_text">
+								<p>開放的な空と一面に広がる緑の芝生が特徴。</p>
+								<p>ヨガや読書など、どなた様でもお遊びいただけます。</p>
+								<p>お買物の隙間にゆったりとした時間をお過ごしください。</p>
+							</div>
+						</div>
+						<div class="about_flex_img radius_10 overflow_hidden"><img src="img/about/about_spot02.jpg" /></div>
+					</div>
+				</div>
+				
+				<div class="bg_fff spot_box">
+					<div class="d-flex jc-c about_flex about_flex_3">
+						<div class="about_flex_text">
+							<h3>フードテラス ちゅふぁーら</h3>
+							<div class="about_text">
+								<p>抜群のロケーションが楽しめる飲食ゾーン 『フードテラス ちゅふぁーら』。</p>
+								<p>「ホッとひといき まんぷくに」をコンセプトとしたフードコートです。「ちゅふぁーら」は沖縄の言葉で「お腹いっぱい」という意味で、多世代がくつろぎながらお腹も心も満たしていただける場所を創出したいという想いを込めて名付けました。</p>
+								<p>フードコート内には、ファミリーやグループにおすすめのボックス席や小上がり席、少人数の方におすすめのカウンター席など全202席の座席をご用意しており、ランチやディナーはもちろん、お買い物中の休憩などさまざまなシーンでご活用いただけます。</p>
+							</div>
+						</div>
+						<div class="about_flex_img radius_10 overflow_hidden"><img src="img/about/about_spot03.jpg" /></div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+			<footer>
+				<!--div class="sec sec_guide radius_80 bg2">
+					<div class="inner">
+						<div class="ttl2">
+							<h3>GUIDE</h3>
+							<h5>あしびなーを楽しむ方法</h5>
+						</div>
+						<div class="guide_list">
+							<div class="guide_item"><a href="##"><img src="/img/top/guide_img.jpg"/></a></div>
+							<div class="guide_item"><a href="##"><img src="/img/top/guide_img.jpg"/></a></div>
+							<div class="guide_item"><a href="##"><img src="/img/top/guide_img.jpg"/></a></div>
+							<div class="guide_item"><a href="##"><img src="/img/top/guide_img.jpg"/></a></div>
+							<div class="guide_item"><a href="##"><img src="/img/top/guide_img.jpg"/></a></div>
+							<div class="guide_item"><a href="##"><img src="/img/top/guide_img.jpg"/></a></div>
+						</div>
+					</div>
+				</div-->
+				
+										<div class="ft_bnr">
+						<div class="inner">
+							<div class="bnr_list">
+																<div class="bnr_item"><a href="https://www.daiwaroynet.jp/batonsuite/okinawa-kourijima/" target="_blank"><img src="/share/banners/4/4.jpg?1796998686=" title="BATON SUITE OKINAWA-KOURIJIMA"/></a></div>
+																<div class="bnr_item"><a href="https://www.daiwaroynet.jp/hotelist/?category=area9" target="_blank"><img src="/share/banners/5/5.jpg?1796998686=" title="ダイワロイネットホテル"/></a></div>
+																<div class="bnr_item"><a href="https://www.ashibinaa.com/enq-reservation.html" target="_blank"><img src="/share/banners/3/3.png?1796998686=" title="団体バス駐車場"/></a></div>
+																<div class="bnr_item"><a href="https://d-space.daiwahousegroup.jp/facility/detail?id=185" target="_blank"><img src="/share/banners/12/12.jpg?1796998686=" title="D-SPACE"/></a></div>
+																<div class="bnr_item"><a href="https://www.umikajiterrace.com/" target="_blank"><img src="/share/banners/10/10.png?1796998686=" title="瀬長島ウミカジテラス"/></a></div>
+																<div class="bnr_item"><a href="https://www.ashibinaa.com/page/shareholder-benefits/shops/index.html" target="_blank"><img src="/share/banners/15/15.jpg?1796998686=" title="株主優待大和ハウスグループ共通商品券 対象外テナント一覧"/></a></div>
+															</div>
+						</div>
+					</div>
+									</div>
+				<div class="ft_bgbox p_relative">
+					<div class="page_top"><a onclick="goTop();" href="##">PAGE TOP<i></i></a></div>
+					<div class="ft_bg full_img sec_about_bg1"><img class="pc" src="/img/common/ft_bg.png" /><img class="sp" src="/img/common/ft_bg_sp.png" /></div>
+					<div class="bg_linear">
+						<div class="sec_about_bg "><img src="/img/common/bg_01.png" /></div>
+						<div class="ft_wrap">
+							<div class="d-flex jc-b ai-c ft_wrap_flex">
+								<div class="ft_wrap_l">
+									<div class="ft_logo_flex">
+										<div class="ft_logo"><a href="/"><img src="/img/common/logo.png" /></a></div>
+										<div class="ft_logo_text">
+											<h3>沖縄アウトレットモールあしびなー</h3>
+											<p>〒901-0225 沖縄県豊見城市豊崎1-188</p>
+											<p>TEL. 098-891-6000</p>
+										</div>
+									</div>
+									<div class="worktime">
+										<div class="worktime_l">
+											<h5>■ 営業時間</h5>
+											<h3>10:00～20:00</h3>
+										</div>
+										<div class="worktime_r">
+											<div class="worktime_tips">
+												<p>※飲食店は店舗により異なります。</p>
+												<p>※天候により臨時休業する場合がございます。</p>
+												<p>※営業時間は変更になる場合がございます。</p>
+											</div>
+											<div class="morelink">
+												<a href="/page/services.html#businessHours">詳細はこちら</a>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="menu_share ft_share">
+									<a target="_blank" href="https://www.instagram.com/ashibinaa_outlet"><img class="menu_icon_share" src="/img/common/icon_ins.png" /></a>
+									<a target="_blank" href="https://www.facebook.com/ashibinaa"><img class="menu_icon_share" src="/img/common/icon_f.png" /></a>
+									<a target="_blank" href="https://twitter.com/ashibinaa_oki"><img class="menu_icon_share" src="/img/common/icon_x.png" /></a>
+									<a target="_blank" href="https://line.me/R/ti/p/@960yykuv"><img class="menu_icon_share" src="/img/common/icon_line.png" /></a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="ft_copyright d-flex jc-b ai-c">
+					<div class="sp ft_copyright_spcompany">
+						<a href="https://www.dh-realty.co.jp" target="_blank">会社情報</a>
+					</div>
+					<div class="ft_cyrt_logo">
+						<a target="_blank" href="https://www.dh-realty.co.jp"><img class="pc" src="/img/common/cr_logo_pc.png" /><img class="sp" src="/img/common/cr_logo_sp.png" /></a>
+						<div class="ft_link">
+							<p><a href="https://www.dh-realty.co.jp" target="_blank">会社情報</a></p>
+							<div class="ft_link2">
+								<a href="https://www.daiwahouse.co.jp/" target="_blank">大和ハウスグループ</a>|<a href="/page/policy.html">サイトのご利用について</a>|<a href="https://www.dh-realty.co.jp/privacypolicy/" target="_blank">個人情報保護方針</a>
+							</div>
+						</div>
+					</div>
+					<div class="ft_cyrt_text">
+						<div class="ft_cyrt_text_logo"><img src="/img/common/e203f6f.png" /></div>
+						<p class="copyright">Copyright Daiwa House Realty Mgt.Co., Ltd All Right Reserved.</p>
+					</div>
+				</div>
+				<div class="fixed_btn">
+					<a href="/events.html"><span class="fixed_btn_img bg_linear"><img src="/img/common/icon_event_w.png" /></span><span>イベントカレンダー</span></a>
+				</div>
+				<div class="ft_menu_fixed">
+					<div class="d-flex jc-c kv_menu_flex">
+						<div class="kv_menu_item"><a href="/floor-guide.html"><img class="menu_icon" src="/img/common/icon_floor-guide.png"><span>フロアガイド</span></a></div>
+						<div class="kv_menu_item"><a href="/shop-guide.html"><img class="menu_icon" src="/img/common/icon_shop-guide.png"><span>ショップガイド</span></a></div>
+						<div class="kv_menu_item"><a href="/events.html"><img class="menu_icon" src="/img/common/icon_event.png"><span>イベント</span></a></div>
+						<div class="kv_menu_item"><a href="/page/access.html"><img class="menu_icon" src="/img/common/icon_access.png"><span>アクセス</span></a></div>
+					</div>
+				</div>
+			</footer>
+		</main>
+	</body>
+</html>

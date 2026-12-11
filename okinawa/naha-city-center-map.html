@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Okinawa city center — Naha</title>
+<style>
+html,body{margin:0;padding:0}
+.wrap{display:flex;flex-direction:column;gap:12px}
+.lead{margin:0}
+.grid{display:grid;grid-template-columns:minmax(0,10fr) minmax(0,11fr);gap:12px;align-items:start}
+.col{display:flex;flex-direction:column;gap:12px;min-width:0}
+.map{margin:0;padding:0;overflow:hidden;position:relative;min-width:0;background:var(--card)}
+.map figcaption{padding:8px 12px 7px;font-size:.8rem;line-height:1.35;color:var(--muted-foreground)}
+.map figcaption b{color:var(--foreground);font-weight:600}
+.stack{position:relative;display:block;width:100%;overflow:hidden}
+.stack img{position:absolute;inset:0;display:block;width:100%;height:100%}
+.dk{display:none}
+html.dkm .dk{display:block}
+html.dkm .lt{display:none}
+.scroll{overflow-x:auto;scrollbar-width:thin}
+.scroll .stack{min-width:600px}
+.stack.full{min-width:1440px!important;width:1440px;max-width:none}
+.sc{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;padding:7px 12px 9px;font-size:.74rem;color:var(--muted-foreground)}
+.sc span{white-space:nowrap}
+.sc .lg{display:inline-block;box-sizing:border-box;margin-right:7px;vertical-align:-1.5px}
+.sc button{margin-left:auto}
+button.c{font:inherit;font-size:.7rem;line-height:1.3;padding:1px 9px;border-radius:999px;border:1px solid var(--border);background:transparent;color:var(--muted-foreground);cursor:pointer;white-space:nowrap}
+button.c:hover{color:var(--foreground);border-color:var(--muted-foreground)}
+button.c[aria-pressed="true"]{background:var(--foreground);color:var(--background);border-color:transparent}
+.facts{padding:10px 12px 8px}
+.facts h3{margin:0 0 4px;font-size:.78rem;font-weight:600;color:var(--muted-foreground);letter-spacing:.02em}
+.k{width:100%;border-collapse:collapse;font-size:.82rem}
+.k th{text-align:left;font-weight:500;color:var(--muted-foreground);padding:0 8px 2px 0;font-size:.74rem}
+.k th.n{text-align:right}
+.k td{padding:2.5px 8px 2.5px 0;vertical-align:top;white-space:nowrap}
+.k td.n{font-variant-numeric:tabular-nums;text-align:right}
+.k tr.total td{font-weight:600}
+.note{font-size:.78rem;line-height:1.4;color:var(--muted-foreground);margin:6px 0 0}
+details.data{padding:8px 12px 10px}
+details.data summary{cursor:pointer;font-size:.82rem}
+.seg{display:inline-flex;margin:10px 0 0;border:1px solid var(--border);border-radius:999px;overflow:hidden}
+.seg button{font:inherit;font-size:.74rem;padding:3px 11px;border:0;background:transparent;color:var(--muted-foreground);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--foreground);color:var(--background)}
+details.data pre{margin:8px 0 0;padding:10px 12px;max-height:260px;overflow:auto;font-size:.68rem;line-height:1.45;background:var(--code-background);color:var(--code-foreground);border-radius:var(--radius,6px);white-space:pre}
+.src{font-size:.72rem;line-height:1.45;color:var(--muted-foreground);margin:0}
+.solo .oc-box{border:1px solid var(--border);border-radius:8px}
+.solo body{background:var(--background);color:var(--foreground);padding:16px;font-family:system-ui,sans-serif}
+@media (max-width:640px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="lead">Okinawa's city center is <b>Naha (那覇市)</b>, the prefectural capital. Its downtown core — the Kokusai-dori / Kumoji area beside the Prefectural Office — is at <b>26.21618° N, 127.68789° E</b>. The three maps below are rendered from the TopoJSON and GeoJSON listed at the end of the page.</p>
+
+  <div class="grid">
+    <figure class="map oc-box" id="figB">
+      <figcaption><b>Okinawa Island, south-central part</b> — municipal boundaries from the Okinawa TopoJSON (42 geometries).</figcaption>
+      <div class="stack" style="aspect-ratio:340/368"><img class="lt" src="maps/overlay-B-light.png" alt="Map of south-central Okinawa Island with municipal boundaries; Naha is highlighted in red at the south-west coast and pinned as the city center."><img class="dk" src="maps/overlay-B-dark.png" alt="Map of south-central Okinawa Island with municipal boundaries; Naha is highlighted in red at the south-west coast and pinned as the city center."></div>
+    </figure>
+    <div class="col">
+      <figure class="map oc-box" id="figA">
+        <figcaption><b>Okinawa Prefecture</b> — the island in the 1,000&nbsp;km-long prefecture.</figcaption>
+        <div class="stack" style="aspect-ratio:372/152"><img class="lt" src="maps/overlay-A-light.png" alt="Locator map of Okinawa Prefecture: Okinawa Island highlighted near the upper right, a red pin marks Naha at its southern end."><img class="dk" src="maps/overlay-A-dark.png" alt="Locator map of Okinawa Prefecture: Okinawa Island highlighted near the upper right, a red pin marks Naha at its southern end."></div>
+      </figure>
+      <section class="oc-box facts">
+        <h3>COORDINATES · WGS84</h3>
+        <div class="oc-table"><table class="k">
+          <thead><tr><th>Point</th><th class="n">Latitude</th><th class="n">Longitude</th><th></th></tr></thead>
+          <tbody><tr class="total"><td>City center</td><td class="n">26.21618</td><td class="n">127.68789</td><td class="c"><button type="button" class="c" data-c="26.21618, 127.68789">copy</button></td></tr><tr class=""><td>Naha City Hall</td><td class="n">26.21232</td><td class="n">127.67915</td><td class="c"><button type="button" class="c" data-c="26.21232, 127.67915">copy</button></td></tr><tr class=""><td>Prefectural Office</td><td class="n">26.21236</td><td class="n">127.68098</td><td class="c"><button type="button" class="c" data-c="26.21236, 127.68098">copy</button></td></tr><tr class=""><td>Naha City, area center</td><td class="n">26.21040</td><td class="n">127.68439</td><td class="c"><button type="button" class="c" data-c="26.21040, 127.68439">copy</button></td></tr></tbody>
+        </table></div>
+        <p class="note">Naha Airport is 3.7&nbsp;km west of the center. <b>Okinawa City</b> (沖縄市, “Koza”) is a different city 17.6&nbsp;km north-east — if that is the one you meant, its city hall is at 26.33436, 127.80557 (grey pin).</p>
+      </section>
+    </div>
+  </div>
+
+  <figure class="map oc-box" id="figC">
+    <figcaption><b>Naha city center at street level</b> — OpenStreetMap roads, coastline and the Yui Rail monorail. The red street is Kokusai-dori (1.6&nbsp;km); the pin sits at its midpoint.</figcaption>
+    <div class="scroll"><div class="stack" id="stackC" style="aspect-ratio:720/348"><img class="lt" src="maps/overlay-C-light.png" alt="Street map of central Naha: Kokusai-dori in red, the Yui Rail monorail in blue, a red pin at the street midpoint labelled Naha city center."><img class="dk" src="maps/overlay-C-dark.png" alt="Street map of central Naha: Kokusai-dori in red, the Yui Rail monorail in blue, a red pin at the street midpoint labelled Naha city center."></div></div>
+    <div class="sc">
+      <span><i class="lg" style="width:18px;height:3px;border-radius:2px;background:var(--chart-1)"></i>Kokusai-dori</span>
+      <span><i class="lg" style="width:18px;height:2.4px;border-radius:2px;background:var(--chart-2)"></i>Yui Rail monorail</span>
+      <span><i class="lg" style="width:18px;height:2.2px;border-radius:2px;background:var(--foreground);opacity:.8"></i>Major road</span>
+      <span><i class="lg" style="width:11px;height:11px;border-radius:2px;background:var(--success);opacity:.6"></i>Park / green space</span>
+      <span><i class="lg" style="width:11px;height:11px;border-radius:50%;background:var(--chart-1)"></i>City center (26.21618, 127.68789)</span>
+      <button type="button" class="c" id="zoomC" aria-pressed="false">View at 100%</button>
+    </div>
+  </figure>
+
+  <details class="oc-box data">
+    <summary>Data: GeoJSON and TopoJSON behind these maps</summary>
+    <div class="seg" role="group" aria-label="data format">
+      <button type="button" data-t="gj" aria-pressed="true">GeoJSON · center points</button>
+      <button type="button" data-t="tj" aria-pressed="false">TopoJSON · municipalities</button>
+    </div>
+    <pre id="preGJ" tabindex="0">{
+ "type": "FeatureCollection",
+ "name": "naha_city_center",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [127.68789, 26.21618]
+   },
+   "properties": {
+    "name": "Naha city center",
+    "name_ja": "那覇市中心部",
+    "kind": "city_center",
+    "description": "Downtown core of Naha, capital of Okinawa Prefecture: length-wise midpoint of Kokusai-dori street (between the Prefectural Office and Makishi)."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [127.68098, 26.21236]
+   },
+   "properties": {
+    "name": "Okinawa Prefectural Office",
+    "name_ja": "沖縄県庁",
+    "kind": "landmark",
+    "description": "Seat of the prefectural government (Izumizaki, Naha)."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [127.67915, 26.21232]
+   },
+   "properties": {
+    "name": "Naha City Hall",
+    "name_ja": "那覇市役所",
+    "kind": "landmark",
+    "description": "Naha municipal government (Sakurazaki 1-1-1)."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [127.68439, 26.2104]
+   },
+   "properties": {
+    "name": "Naha City - area center",
+    "name_ja": "那覇市 図形中心",
+    "kind": "polygon_centroid",
+    "description": "Area centroid of the Naha City polygon (MLIT administrative boundary)."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [127.80557, 26.33436]
+   },
+   "properties": {
+    "name": "Okinawa City Hall",
+    "name_ja": "沖縄市役所",
+    "kind": "other",
+    "description": "Okinawa City (Koza) is a different city in the middle of Okinawa Island, not the prefectural capital."
+   }
+  }
+ ]
+}</pre><pre id="preTJ" tabindex="0" hidden>{
+ "type": "Topology",
+ "transform": {
+  "scale": [
+   4.6092949870936225e-05,
+   4.114251833341006e-05
+  ],
+  "translate": [
+   122.93388568127921,
+   24.045615829007374
+  ]
+ },
+ "arcs": [
+  [
+   [
+    102896,
+    53470
+   ],
+   [
+    70,
+    -29
+   ],
+   [
+    24,
+    -10
+   ],
+   [
+    39,
+    -15
+   ],
+   "… 5 points"
+  ],
+  [
+   [
+    103079,
+    53399
+   ],
+   [
+    81,
+    -6
+   ],
+   [
+    42,
+    -31
+   ],
+   [
+    114,
+    -32
+   ],
+   "… 19 points"
+  ],
+  [
+   [
+    104234,
+    53247
+   ],
+   [
+    6,
+    -63
+   ],
+   [
+    -11,
+    -52
+   ],
+   [
+    -53,
+    -36
+   ],
+   "… 7 points"
+  ]
+ ],
+ "objects": {
+  "N03-21_47_210101": {
+   "type": "GeometryCollection",
+   "geometries": [
+    {
+     "type": "Polygon",
+     "properties": {
+      "N03_001": "沖縄県",
+      "N03_002": null,
+      "N03_003": null,
+      "N03_004": "那覇市",
+      "N03_007": "47201"
+     },
+     "arcs": "… 177 shared arcs; each geometry only indexes them, a negative index is the reversed copy"
+    }
+   ]
+  }
+ }
+}
+
+… 177 arcs, 42 municipalities, 52 KB in total — full file: okinawa-municipalities.topo.json</pre>
+    <p class="note">Saved beside this page in <code>okinawa/</code>: <code>naha-city-center.geojson</code>, <code>okinawa-municipalities.topo.json</code>, <code>okinawa-municipalities.geojson</code>, <code>naha-downtown-osm.geojson</code> (the street extract), and <code>okinawa-city-center.html</code> — the same three maps as one interactive vector page with hover names (open it in a browser).</p>
+  </details>
+  <p class="src">Sources: boundaries — 国土数値情報（行政区域データ）, Ministry of Land, Infrastructure, Transport and Tourism of Japan (2021), TopoJSON/GeoJSON by SmartNews Media Institute (japan-topography); streets, coastline, monorail — © OpenStreetMap contributors (ODbL). Coordinates are [longitude, latitude] in every file.</p>
+</div>
+
+<script>
+(function(){
+'use strict';
+var root=document.documentElement,Q=new URLSearchParams(location.search);
+
+/* Stand-alone fallback theme: inside the chat the host supplies these variables. */
+(function(){var cs=getComputedStyle(root);if(cs.getPropertyValue('--card').trim())return;
+var dark=Q.get('theme')==='dark'||(Q.get('theme')!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);
+var v=dark?{'--background':'#14161a','--foreground':'#eceef1','--muted':'#1d2026','--muted-foreground':'#a3a9b3','--card':'#1b1e24','--card-foreground':'#eceef1','--border':'#343943','--primary':'#eceef1','--primary-foreground':'#14161a','--destructive':'#f2555a','--warning':'#e0a539','--success':'#3fb27f','--info':'#4aa3e0','--code-background':'#111317','--code-foreground':'#d7dbe2','--chart-1':'#ef5350','--chart-2':'#3b9de0','--chart-3':'#3fb27f','--chart-4':'#e0a539','--chart-5':'#8b6fd8','--chart-6':'#d967ad','--radius':'8px','--font-sans':'system-ui','--font-mono':'ui-monospace,monospace'}
+:{'--background':'#ffffff','--foreground':'#1a1c21','--muted':'#f1f2f4','--muted-foreground':'#5f6672','--card':'#ffffff','--card-foreground':'#1a1c21','--border':'#dfe2e7','--primary':'#1a1c21','--primary-foreground':'#ffffff','--destructive':'#d93a3a','--warning':'#b7791f','--success':'#1f8f5f','--info':'#2a7fc9','--code-background':'#f4f5f7','--code-foreground':'#1f2329','--chart-1':'#d93a3a','--chart-2':'#2a7fc9','--chart-3':'#1f8f5f','--chart-4':'#b7791f','--chart-5':'#7c5cd6','--chart-6':'#c2338a','--radius':'8px','--font-sans':'system-ui','--font-mono':'ui-monospace,monospace'};
+root.className+=' solo';for(var k in v)root.style.setProperty(k,v[k]);})();
+
+/* Pick the light or dark linework from the theme's own text colour (re-checked, so a theme switch updates it). */
+(function(){var probe=document.createElement('span');probe.style.display='none';document.body.appendChild(probe);
+var cv=document.createElement('canvas');cv.width=cv.height=1;var cx=cv.getContext('2d'),last=null;
+function lum(c){try{cx.clearRect(0,0,1,1);cx.fillStyle=c;cx.fillRect(0,0,1,1);var d=cx.getImageData(0,0,1,1).data;return (0.2126*d[0]+0.7152*d[1]+0.0722*d[2])/255;}catch(e){var m=c.match(/[\d.]+/g);return m&&m.length>=3?(0.2126*m[0]+0.7152*m[1]+0.0722*m[2])/255:0.5;}}
+function apply(){probe.style.color='var(--foreground)';var c=getComputedStyle(probe).color;if(c===last)return;last=c;root.classList.toggle('dkm',lum(c)>0.5);}
+apply();setInterval(apply,1200);})();
+
+/* Street map at full resolution (pan sideways), coordinate copy buttons, raw data tabs. */
+document.getElementById('zoomC').addEventListener('click',function(){var on=document.getElementById('stackC').classList.toggle('full');this.setAttribute('aria-pressed',on?'true':'false');this.textContent=on?'Fit to width':'View at 100%';});
+document.querySelectorAll('button[data-c]').forEach(function(b){b.addEventListener('click',function(){
+  var txt=b.getAttribute('data-c'),ok=false;
+  function done(){var o=b.textContent;b.textContent=ok?'copied':'copy failed';setTimeout(function(){b.textContent=o;},1400);}
+  function fallback(){try{var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();ok=document.execCommand('copy');ta.remove();}catch(e){}done();}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(function(){ok=true;done();},fallback);else fallback();});});
+(function(){var g=document.getElementById('preGJ'),t=document.getElementById('preTJ'),bs=document.querySelectorAll('.seg button');
+  function show(w){g.hidden=w!=='gj';t.hidden=w!=='tj';bs.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-t')===w?'true':'false');});}
+  bs.forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-t'));});});
+})();
+})();
+</script>
+</body>
+</html>

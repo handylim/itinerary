@@ -1,0 +1,4582 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-05T16:50:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "relation",
+  "id": 17354019,
+  "members": [
+    {
+      "type": "node",
+      "ref": 9717768542,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10934185941,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10934185934,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10934185925,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10934185945,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9702844394,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9738944489,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 1806709079,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 5241429308,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9494927058,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 1797087469,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9441249949,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10939917153,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10939917169,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10939917165,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10596249357,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10596249361,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10596249337,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10596249371,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9502442440,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9391713072,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9391713079,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9391713074,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9233038415,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9233075617,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9391713082,
+      "role": "platform"
+    },
+    {
+      "type": "way",
+      "ref": 62082465,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002593427,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1181142870,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 92896580,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127974046,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002593421,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 574649977,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 53577992,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 989066160,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155956,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 50907057,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 521264099,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155969,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 513015519,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 513015518,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042412,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042399,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042398,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 54856797,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042402,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 54856788,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456259890,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042405,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 988643008,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042406,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005199584,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005199588,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005199589,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005199592,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 988643007,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155784,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155780,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155781,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869071,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1024424773,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155779,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867263,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155783,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155782,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997365640,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 127908874,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997365639,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997365638,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 127908897,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867319,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867645,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869216,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867463,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869154,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868069,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868341,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868394,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869755,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867984,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869846,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869532,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868026,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869686,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867302,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868360,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869799,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868651,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867705,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 983271826,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867057,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868719,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868261,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867079,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868067,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 166092092,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1262905485,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868674,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 393156686,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155823,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155824,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155822,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 978457069,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997016194,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997016195,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997016202,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 976589645,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 144982725,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124237497,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997181820,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997181818,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 808680072,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 987952191,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 557794579,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 557794580,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "charge": "260 JPY",
+    "colour": "#3399FF",
+    "contact:website": "https://daiichibus.co.jp/contact/",
+    "description": "三重城発新川営業所行き",
+    "fee": "yes",
+    "from": "三重城",
+    "name": "識名牧志線 (新川営業所行き）",
+    "network": "市内線",
+    "operator": "那覇バス",
+    "payment:cash": "yes",
+    "payment:ic": "yes",
+    "payment:okica": "yes",
+    "public_transport:version": "2",
+    "ref": "5",
+    "route": "bus",
+    "to": "新川営業所",
+    "type": "route",
+    "website:operator": "https://daiichibus.co.jp/"
+  }
+},
+{
+  "type": "relation",
+  "id": 17354020,
+  "members": [
+    {
+      "type": "node",
+      "ref": 9391713082,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9047655169,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 1803876188,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9233038416,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9391713086,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9391713077,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9391713076,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9502406795,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10596249324,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10596249382,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10596249323,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10596249339,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9044697827,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10939917151,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10939917152,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9441254587,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10596249364,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9494927036,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 3071533291,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 1806701723,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 1806907442,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10596249353,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9702844383,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9706800378,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10934185944,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10629191466,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10934185939,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10934185937,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9717768542,
+      "role": "platform"
+    },
+    {
+      "type": "way",
+      "ref": 1178792284,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 557794579,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 999050254,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997016199,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155763,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1034288616,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1034288614,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1034288615,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997016198,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997016196,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 999050255,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 999050256,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 393156687,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1262905485,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 166092092,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868067,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867079,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868261,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868719,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867057,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 983271826,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867705,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868651,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869799,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868360,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867302,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869686,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868026,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869532,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869846,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867984,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869755,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868394,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868341,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124868069,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869154,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867463,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869216,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867645,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867319,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 127908897,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997365638,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997365639,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 127908874,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997365640,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155782,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155783,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124867263,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155779,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1024424773,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869071,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155781,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155780,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 998155784,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 988643007,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005199592,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005199589,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005199588,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005199584,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042406,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 337681105,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 513094773,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456259889,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042407,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042403,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 142598252,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042401,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155970,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 93077017,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042397,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 513015520,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155969,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 521264099,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 50907057,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155956,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 989066160,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 53577992,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 574649977,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002593421,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127974046,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002593424,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 95132031,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1181142871,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "charge": "260 JPY",
+    "colour": "#3399FF",
+    "contact:website": "https://daiichibus.co.jp/contact/",
+    "description": "新川営業所発三重城行き",
+    "fee": "yes",
+    "from": "新川営業所",
+    "name": "識名牧志線 (三重城行き）",
+    "network": "市内線",
+    "operator": "那覇バス",
+    "payment:cash": "yes",
+    "payment:ic": "yes",
+    "payment:okica": "yes",
+    "public_transport:version": "2",
+    "ref": "5",
+    "route": "bus",
+    "to": "三重城",
+    "type": "route",
+    "website:operator": "https://daiichibus.co.jp/"
+  }
+},
+{
+  "type": "relation",
+  "id": 19920606,
+  "members": [
+    {
+      "type": "node",
+      "ref": 13566783097,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 13350130089,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 13354642771,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12640344480,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12640344493,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12623282848,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10572246491,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 11733178121,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12627978418,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 11949906645,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12985764424,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12985764422,
+      "role": "platform"
+    },
+    {
+      "type": "way",
+      "ref": 1128211164,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456397367,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1128211163,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887526,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124885578,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887318,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124889624,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124885517,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124884671,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124886157,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124889501,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178227,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887935,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1036005054,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479845138,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1036005058,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1033233316,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 712413393,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1036005071,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1033233313,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479847755,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479847754,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479847757,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1136676759,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479847756,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1131966611,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178228,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456397373,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456397366,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456397370,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406448,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178230,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178228,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1131966612,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479845137,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479845134,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479845129,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479845124,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1569911789,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 844129682,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1137575041,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1313055035,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406443,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 785825307,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887617,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887189,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406437,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406439,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 883780217,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887189,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887617,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406440,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178221,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124888299,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178220,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 460202136,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406445,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178219,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178246,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178244,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479845139,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1429427058,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000822597,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 844129683,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000822599,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479845146,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 244654373,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000822576,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000822575,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479845148,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807288,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806606,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807272,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807273,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807281,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807283,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363543444,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1100886658,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363543445,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363543444,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363543446,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807285,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807305,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125807298,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125807649,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806780,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806213,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806499,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806159,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806246,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807302,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363543443,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1428437990,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363542722,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363542721,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125805828,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807297,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807293,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807292,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807276,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806174,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 244654372,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807274,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 244654378,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807270,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807275,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 785801764,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 785801765,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000773538,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 375927979,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 498571339,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 990196914,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807255,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806379,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806805,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806149,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 487808213,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1262796103,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 990202486,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1262796099,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1262796101,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806507,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456236814,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 978741732,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806149,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806805,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806379,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807255,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807254,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1182818662,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 562915352,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000399029,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127998954,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127998956,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 47345194,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127998951,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127998950,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127998943,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127998942,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1078527103,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 711947780,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 54311325,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 987948949,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 987948950,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 992223424,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 552547163,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005247200,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 552547161,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005247201,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 47133192,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 142992899,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 991597830,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 986279639,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 562629518,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 562629519,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 999751159,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869493,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923940,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923933,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 304497954,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 304497950,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 304497930,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 304497936,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 397737518,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1427256777,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 304497957,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1395930320,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456259888,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1395930317,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923927,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 821262461,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1339831094,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 438077252,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 438077251,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 438077250,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 976316134,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 438148985,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155960,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 521262986,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 992341556,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 992341558,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155958,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 983931216,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155957,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155956,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 50907057,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 521264099,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155969,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 513015519,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 513015518,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042412,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042399,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042398,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 54856797,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042402,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 54856788,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14119944579,
+      "role": "platform"
+    }
+  ],
+  "tags": {
+    "colour": "#00FFFF",
+    "description": "琉球ホテル＆リゾート名城ビーチ発国際通り入口行き",
+    "from": "琉球ホテル＆リゾート名城ビーチ",
+    "name": "TK02 ウミカジライナー(那覇行き)",
+    "network": "東京バス",
+    "operator": "東京バス",
+    "public_transport:version": "2",
+    "ref": "TK02",
+    "route": "bus",
+    "to": "国際通り入口",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 19920608,
+  "members": [
+    {
+      "type": "node",
+      "ref": 12985764421,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12985764423,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 13120419365,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10943898799,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 11733178121,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12627978418,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12623282848,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 10572246491,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12640344486,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12640344480,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 13354642771,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 13350130089,
+      "role": "platform"
+    },
+    {
+      "type": "way",
+      "ref": 1456259889,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042407,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042403,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 142598252,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042401,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155970,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 93077017,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1002042397,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 513015520,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155969,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 521264099,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 50907057,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155956,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 981462473,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155968,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155967,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155966,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155965,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 997155959,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 992341554,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 992341553,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 154096041,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 976316135,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 438148989,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 154096042,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 154096039,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1339831095,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 154096040,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923924,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923925,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124866944,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869059,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 142992887,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923955,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923954,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923952,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923951,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923931,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124869087,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923930,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923929,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923938,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923937,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923932,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 304497954,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 304497950,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 304497930,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 304497936,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 397737518,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1427256777,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 304497957,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1395930320,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456259888,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1395930317,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923927,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1001923928,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 821262460,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 304497906,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 562679248,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 562629517,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 562629520,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 986279636,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 991597833,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 47133192,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005247201,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005247198,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005247197,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1005247205,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 54311327,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 992223432,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 992223427,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 142173448,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 992223429,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127998944,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127998945,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127998947,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127998949,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 987948953,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127998955,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1127998952,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1182929454,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000773537,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1264089943,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000773539,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 711947783,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1016540250,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807254,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807255,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806379,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806805,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806149,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 487808213,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1262796103,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 990202486,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1262796099,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1262796101,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806507,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456236814,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 978741732,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806149,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806805,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806379,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807255,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807254,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 711947781,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 711947783,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 711947782,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806447,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806893,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 785801766,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807271,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 785801767,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807277,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125807235,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807278,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125805722,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807283,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363543444,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1100886658,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363543445,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363543444,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363543446,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807285,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807305,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125807298,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125807649,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806780,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806213,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806499,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806159,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806246,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807302,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363543443,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1428437990,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363542722,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1363542721,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125805828,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807297,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807293,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807292,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807276,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807281,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000807280,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125806478,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000822572,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 792101793,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000822577,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000822578,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 125805788,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479845147,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000822600,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000822601,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479845143,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000822602,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1000822604,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479845141,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406447,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1311723615,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178245,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 460202137,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406445,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178247,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406444,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 785825307,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887617,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887189,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406437,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406439,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 883780217,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887189,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887617,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406440,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178221,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124888299,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178220,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 460202136,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406445,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178219,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178246,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178244,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1311723614,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406447,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1429427057,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1137575044,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 479845125,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124890039,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 844129685,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887039,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1131966614,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178229,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178228,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456397373,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456397366,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456397370,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456406448,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178230,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178228,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178229,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 258568932,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1136676758,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124886173,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124886703,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124885819,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1033233310,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124889281,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1036005059,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1033233314,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887670,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1036005056,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1036005055,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1036005052,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887935,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456178227,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124889501,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124886157,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124884671,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124885517,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124889624,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887318,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124885578,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 124887526,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1128211163,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1456397367,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1128211164,
+      "role": ""
+    },
+    {
+      "type": "node",
+      "ref": 14119944578,
+      "role": "platform"
+    }
+  ],
+  "tags": {
+    "colour": "#00FFFF",
+    "description": "国際通り入口発琉球ホテル＆リゾート名城ビーチ行き",
+    "from": "国際通り入口",
+    "name": "TK02 ウミカジライナー(糸満行き)",
+    "network": "東京バス",
+    "operator": "東京バス",
+    "public_transport:version": "2",
+    "ref": "TK02",
+    "route": "bus",
+    "to": "琉球ホテル＆リゾート名城ビーチ",
+    "type": "route"
+  }
+},
+{
+  "type": "node",
+  "id": 1797087469,
+  "lat": 26.2176439,
+  "lon": 127.6981175,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "メディカルプラザ大道中央",
+    "name:ja": "メディカルプラザ大道中央",
+    "name:ja-Hira": "めでぃかるぷらざだいどうちゅうおう",
+    "old_name": "大道中央病院前",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=3b1a2f18-b422-4dec-b5ea-a5451074ff8c"
+  }
+},
+{
+  "type": "node",
+  "id": 1803876188,
+  "lat": 26.2061246,
+  "lon": 127.7246391,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "県立医療センター東口",
+    "name:en": "Kenrityu Iryo Center higashiguchi",
+    "name:ja": "県立医療センター東口",
+    "name:ja-Hira": "けんりついりょうせんたーひがしぐち",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=d0084f98-7e3a-4938-8699-b027f835b22a&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 1806701723,
+  "lat": 26.2139537,
+  "lon": 127.6814902,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "松尾一丁目",
+    "name:ja": "松尾一丁目",
+    "name:ja-Hira": "まつおいっちょうめ",
+    "public_transport": "platform",
+    "source": "image;Bing,2010-09-26",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=8a87c213-6a78-48da-9071-79493c6aaaf6&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 1806709079,
+  "lat": 26.2145719,
+  "lon": 127.6829241,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "松尾一丁目",
+    "name:ja-Hira": "まつおいっちょうめ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=4998b77f-1ba6-488d-9cfc-d60812b40a80&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 1806907442,
+  "lat": 26.2143053,
+  "lon": 127.6799169,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "パレットくもじ前",
+    "name:ja-Hira": "ぱれっとくもじまえ",
+    "public_transport": "platform",
+    "source": "image;Bing,2010-09-26",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=0e11c94a-223b-4a6b-ad68-7ef9cfc15c5b&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 3071533291,
+  "lat": 26.2165289,
+  "lon": 127.6891882,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "てんぶす前",
+    "name:ja": "てんぶす前",
+    "name:ja-Hira": "てんぶすまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/ArrivalSearch?stationSid=d204b986-b417-405c-9ac0-4a2677eace51",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5241429308,
+  "lat": 26.2166879,
+  "lon": 127.6892214,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "てんぶす前",
+    "name:ja-Hira": "てんぶすまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=06fe6b6b-ed4f-45a3-b73a-dea71ea81c7a&fromType=stationSearch&qrFlag=0",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9044697827,
+  "lat": 26.2124172,
+  "lon": 127.7043823,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "県営繁多川団地入口",
+    "name:ja-Hira": "けんえいはんたがわだんちいりぐち",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=0488b1a0-3066-4cb5-82ff-df2121e73b30&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9047655169,
+  "lat": 26.2052536,
+  "lon": 127.7239585,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "県立医療センター",
+    "name:ja-Hira": "けんりついりょうせんたー",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=e4fb2d47-dcf9-422d-ab7f-d71e0a3123df&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9233038415,
+  "lat": 26.2059873,
+  "lon": 127.7224588,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "県立医療センター前",
+    "name:en": "Kenritsu Iryo Center mae",
+    "name:ja": "県立医療センター前",
+    "name:ja-Hira": "けんりついりょうせんたーまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=70c84e9c-4d2f-4012-9748-3485a20f4ba5&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9233038416,
+  "lat": 26.2059173,
+  "lon": 127.7226831,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "県立医療センター前",
+    "name:en": "Kenritsu Iryo Center mae",
+    "name:ja": "県立医療センター前",
+    "name:ja-Hira": "けんりついりょうせんたーまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=57ebdd2a-1a25-4f4a-a24e-ca6aa40b9aea&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9233075617,
+  "lat": 26.2054126,
+  "lon": 127.7254542,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "県立医療センター東口",
+    "name:en": "Kenrityu Iryo Center higashiguchi",
+    "name:ja": "県立医療センター東口",
+    "name:ja-Hira": "けんりついりょうせんたーひがしぐち",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=ac4c456c-3585-43ad-8cc3-3488b4b361b9&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9391713072,
+  "lat": 26.2056484,
+  "lon": 127.7148696,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "識名園前",
+    "name:ja-Hira": "しきなえんまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=f915f3d8-68b2-4fa7-87f7-3bb0e8c5180e&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9391713074,
+  "lat": 26.2033110,
+  "lon": 127.7203884,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "真和志高校前",
+    "name:en": "Mawashi koko mae",
+    "name:ja": "真和志高校前",
+    "name:ja-Hira": "まわしこうこうまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=565de991-13d5-40de-bb7a-a9fb86edc42d&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9391713076,
+  "lat": 26.2064888,
+  "lon": 127.7148305,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "識名園前",
+    "name:ja-Hira": "しきなえんまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=f269f96f-5649-4d14-9a86-a527085520b1&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9391713077,
+  "lat": 26.2046156,
+  "lon": 127.7175407,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "真地",
+    "name:ja-Hira": "まあじ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=8c1c8280-cf6b-4bd4-925b-a87daad8f70f&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9391713079,
+  "lat": 26.2046690,
+  "lon": 127.7176797,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "真地",
+    "name:ja-Hira": "まあじ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=680adeab-01d4-4f6c-b1b8-98627cfed7ee&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9391713082,
+  "lat": 26.2040394,
+  "lon": 127.7259629,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "新川営業所",
+    "name:ja-Hira": "あらかわえいぎょうしょ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=0649244c-4c74-4314-9f27-d8cbe9d14f07&fromType=stationSearch&qrFlag=0",
+    "wikipedia": "ja:那覇バス新川営業所"
+  }
+},
+{
+  "type": "node",
+  "id": 9391713086,
+  "lat": 26.2043444,
+  "lon": 127.7210602,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "真和志高校前",
+    "name:en": "Mawashi koko mae",
+    "name:ja": "真和志高校前",
+    "name:ja-Hira": "まわしこうこうまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=f1617fd7-fdfe-4b8e-8df1-969821f96cf6&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9441249949,
+  "lat": 26.2159036,
+  "lon": 127.7004748,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "松川",
+    "name:ja-Hira": "まつがわ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=bd034ee8-fd94-4e62-9d9a-df6805b7f7db&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9441254587,
+  "lat": 26.2164596,
+  "lon": 127.7000323,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "松川",
+    "name:ja-Hira": "まつがわ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=909a74ba-1842-413b-bbf4-adc3570300fd&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9494927036,
+  "lat": 26.2178660,
+  "lon": 127.6930844,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "安里",
+    "name:en": "Asato",
+    "name:ja": "安里",
+    "name:ja-Hira": "あさと",
+    "name:ko": "아사토",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "source": "image;Bing,2010-09-26",
+    "tactile_paving": "yes",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=340ccd7e-82b2-40f3-ba4d-768d09c7f1e2&fromType=stationSearch&qrFlag=0",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9494927058,
+  "lat": 26.2179478,
+  "lon": 127.6929848,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "安里",
+    "name:en": "Asato",
+    "name:ja": "安里",
+    "name:ja-Hira": "あさと",
+    "name:ko": "아사토",
+    "public_transport": "platform",
+    "source": "image;Bing,2010-09-26",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=70e0f896-17d5-474e-bd24-265dc5cefb81&fromType=stationSearch&qrFlag=0",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9502406795,
+  "lat": 26.2098179,
+  "lon": 127.7131250,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "繁多川",
+    "name:en": "Hantagawa",
+    "name:ja": "繁多川",
+    "name:ja-Hira": "はんたがわ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=dfce87aa-246f-4c6a-a770-6b38fb80cca2&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9502442440,
+  "lat": 26.2098997,
+  "lon": 127.7131788,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "繁多川",
+    "name:en": "Hantagawa",
+    "name:ja": "繁多川",
+    "name:ja-Hira": "はんたがわ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=fd910616-35de-48d0-a21b-6daed1a12fa6&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9702844383,
+  "lat": 26.2165207,
+  "lon": 127.6775723,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "商業高校前",
+    "name:ja-Hira": "しょうぎょうこうこうまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=9fca6788-bc9f-4a53-8caf-32556cdd4f33&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9702844394,
+  "lat": 26.2166981,
+  "lon": 127.6775515,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "商業高校前",
+    "name:ja-Hira": "しょうぎょうこうこうまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=6a6d24e7-4d99-4989-91f0-2779a219ce64&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9706800378,
+  "lat": 26.2187566,
+  "lon": 127.6752672,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "久米孔子廟前",
+    "name:ja-Hira": "くめこうしびょうまえ",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=f6e900b6-38ae-496d-8420-324d5409038f&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9717768542,
+  "lat": 26.2144840,
+  "lon": 127.6666780,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "三重城",
+    "name:ja-Hira": "みえぐすく",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=85c6eaae-a40c-4c13-a4fb-7d1976486e45&fromType=stationSearch&qrFlag=0",
+    "wikipedia": "ja:那覇バス三重城営業所"
+  }
+},
+{
+  "type": "node",
+  "id": 9738944489,
+  "lat": 26.2142751,
+  "lon": 127.6802413,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "沖銀本店前",
+    "name:ja-Hira": "おきぎんほんてんまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=3df0d612-b4b5-4155-964a-15f80a298d96&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10572246491,
+  "lat": 26.1563297,
+  "lon": 127.6510915,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "departures_board": "yes",
+    "highway": "bus_stop",
+    "name": "イーアス沖縄豊崎",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10596249323,
+  "lat": 26.2106298,
+  "lon": 127.7074905,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "識名小学校前",
+    "name:ja-Hira": "しきなしょうがっこうまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=12522884-f871-4f5e-bc5a-1564d52559b9&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10596249324,
+  "lat": 26.2103832,
+  "lon": 127.7109638,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "石田中学校前",
+    "name:ja-Hira": "いしだちゅうがっこうまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=c5b32371-e324-445f-a5c5-6b4c0adaf6be&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10596249337,
+  "lat": 26.2110292,
+  "lon": 127.7085001,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "石田",
+    "name:ja-Hira": "いしだ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=0f723f54-9017-41dc-9055-c942d3d6a7d5&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10596249339,
+  "lat": 26.2111575,
+  "lon": 127.7037938,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "繁多川入口",
+    "name:ja-Hira": "はんたがわいりぐち",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=d4952085-bc69-4f21-b50f-e476bb7831d1&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10596249353,
+  "lat": 26.2151239,
+  "lon": 127.6791366,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "琉銀本店前",
+    "name:ja-Hira": "りゅうぎんほんてんまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=95ca7883-37bb-4c70-8ef8-a9b58ad0b74c&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10596249357,
+  "lat": 26.2110405,
+  "lon": 127.7039997,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "繁多川入口",
+    "name:ja-Hira": "はんたがわいりぐち",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=060a91b1-d487-445f-a1fa-65c12aaebed0&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10596249361,
+  "lat": 26.2101737,
+  "lon": 127.7060321,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "識名小学校前",
+    "name:ja-Hira": "しきなしょうがっこうまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=ad8b2bf1-890d-42e9-b60d-2beeadbc3c63&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10596249364,
+  "lat": 26.2178154,
+  "lon": 127.6972699,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "メディカルプラザ大道中央",
+    "name:ja-Hira": "めでぃかるぷらざだいどうちゅうおう",
+    "old_name": "大道中央病院前",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=0e6c75a9-acea-413c-bd61-56b30c08954d"
+  }
+},
+{
+  "type": "node",
+  "id": 10596249371,
+  "lat": 26.2106171,
+  "lon": 127.7103813,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "石田中学校前",
+    "name:ja-Hira": "いしだちゅうがっこうまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=cd3df095-a4d3-430c-980d-599446234c35&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10596249382,
+  "lat": 26.2108478,
+  "lon": 127.7092169,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "石田",
+    "name:ja-Hira": "いしだ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=99933330-52bb-4b2a-b661-c3fba25acbf7&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10629191466,
+  "lat": 26.2162072,
+  "lon": 127.6716385,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "上之蔵",
+    "name:ja-Hira": "うえのくら",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=34bf96bc-3bc8-444a-813d-f09ba1ded728&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10934185925,
+  "lat": 26.2173360,
+  "lon": 127.6724766,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "上之蔵",
+    "name:ja-Hira": "うえのくら",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=1516e0c3-cf5a-4517-8d9b-d717af45568b&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10934185934,
+  "lat": 26.2140955,
+  "lon": 127.6709460,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "西町",
+    "name:en": "Nishimachi",
+    "name:ja": "西町",
+    "name:ja-Hira": "にしまち",
+    "operator": "那覇バス",
+    "public_transport": "platform",
+    "shelter": "no",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=db6b0770-f74e-4c35-ac3b-fac4114683af&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10934185937,
+  "lat": 26.2121543,
+  "lon": 127.6704010,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "那覇港前",
+    "name:ja-Hira": "なはこうまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=116bafca-d18d-4676-ad8e-4bb54cd0cb13&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10934185939,
+  "lat": 26.2142083,
+  "lon": 127.6710946,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "西町",
+    "name:en": "Nishimachi",
+    "name:ja": "西町",
+    "name:ja-Hira": "にしまち",
+    "operator": "那覇バス",
+    "public_transport": "platform",
+    "shelter": "no",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=63eb21df-3d9a-43bf-b161-963340910b14&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10934185941,
+  "lat": 26.2121320,
+  "lon": 127.6702736,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "那覇港前",
+    "name:ja-Hira": "なはこうまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=2fbf2635-c6ae-48c2-bbb3-dc31093e1bc5&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10934185944,
+  "lat": 26.2180808,
+  "lon": 127.6733737,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "西武門",
+    "name:ja-Hira": "にしんじょう",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=4a50ac87-872e-478c-8bb9-2ad363d1da2c&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10934185945,
+  "lat": 26.2190765,
+  "lon": 127.6745688,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "久米孔子廟前",
+    "name:ja-Hira": "くめこうしびょうまえ",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=3f2d3bce-4be0-41c7-9d02-9dd09ccdaeb6&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10939917151,
+  "lat": 26.2147477,
+  "lon": 127.7047061,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "工業高校前",
+    "name:ja-Hira": "こうぎょうこうこうまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=1ad104cf-fef4-4101-a636-1aa308d77b3d&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10939917152,
+  "lat": 26.2157586,
+  "lon": 127.7037842,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "松川医院前",
+    "name:ja-Hira": "まつがわいいんまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/ArrivalSearch?stationSid=6f2bb7ad-dbee-4678-95d4-9a1f40ee5252"
+  }
+},
+{
+  "type": "node",
+  "id": 10939917153,
+  "lat": 26.2160763,
+  "lon": 127.7033084,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "松川医院前",
+    "name:ja-Hira": "まつがわいいんまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=3c94f62c-ea6c-4e05-ae15-ebb3f8550639&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10939917165,
+  "lat": 26.2128036,
+  "lon": 127.7045007,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "県営繁多川団地入口",
+    "name:ja-Hira": "けんえいはんたがわだんちいりぐち",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=7804dbb5-c57a-49c3-a8a3-53c1302a4ab7&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10939917169,
+  "lat": 26.2150329,
+  "lon": 127.7045746,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "工業高校前",
+    "name:ja-Hira": "こうぎょうこうこうまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=1355da9b-3d42-48ef-ab6f-cddb6a0f831b&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10943898799,
+  "lat": 26.1930794,
+  "lon": 127.6602592,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "赤嶺駅前",
+    "name:ja-Hira": "あかみねえきまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=5d91ba89-4d61-47b5-ae90-6cf330bb43b8&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 11733178121,
+  "lat": 26.1764490,
+  "lon": 127.6418215,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "琉球温泉瀬長島ホテル(ウミカジテラス)",
+    "name:ja-Hira": "りゅうきゅうおんせんせながじまほてる",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11949906645,
+  "lat": 26.2074508,
+  "lon": 127.6510944,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "那覇空港バスのりば4（中部西海岸方面）",
+    "name:en": "Naha Airport 4 (Bus for Central West Coast Area)",
+    "name:ja": "那覇空港バスのりば4（中部西海岸方面）",
+    "name:ja-Hira": "なはくうこう ばすのりば4(ちゅうぶにしかいがんほうめん)",
+    "name:ko": "나하공항 버스 정류장4 (중부서해안 지역)",
+    "name:zh-Hans": "那霸机场巴士站4（中部西海岸方向）",
+    "name:zh-Hant": "那霸機場巴士站4號（中部西海岸方面）",
+    "note": "26,99,132,TK01,TK02",
+    "operator": "琉球バス交通;沖縄バス;東京バス",
+    "public_transport": "platform",
+    "ref": "4"
+  }
+},
+{
+  "type": "node",
+  "id": 12623282848,
+  "lat": 26.1579704,
+  "lon": 127.6573823,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "アウトレットモールあしびなー",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12627978418,
+  "lat": 26.1754337,
+  "lon": 127.6439144,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "ストーリーライン瀬長島",
+    "name:ja-Hira": "すとーりーらいんせながじま",
+    "operator": "東京バス",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12640344480,
+  "lat": 26.1321967,
+  "lon": 127.6530496,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "サザンビーチホテル&リゾート沖縄",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12640344486,
+  "lat": 26.1386905,
+  "lon": 127.6613893,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "道の駅いとまん前",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12640344493,
+  "lat": 26.1387196,
+  "lon": 127.6609602,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "道の駅いとまん",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12985764421,
+  "lat": 26.2140421,
+  "lon": 127.6800771,
+  "tags": {
+    "bus": "yes",
+    "check_date": "2025-07-07",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "国際通り入口",
+    "name:ja-Hira": "こくさいどおりいりぐち",
+    "operator": "東京バス",
+    "public_transport": "platform",
+    "shelter": "no",
+    "website:operator": "https://www.tokyobus.jp/okinawa"
+  }
+},
+{
+  "type": "node",
+  "id": 12985764422,
+  "lat": 26.2143897,
+  "lon": 127.6801656,
+  "tags": {
+    "bus": "yes",
+    "check_date": "2025-07-07",
+    "highway": "bus_stop",
+    "name": "国際通り入口",
+    "name:ja-Hira": "こくさいどおりいりぐち",
+    "note": "降車専用",
+    "operator": "東京バス",
+    "public_transport": "platform",
+    "shelter": "no",
+    "website:operator": "https://www.tokyobus.jp/okinawa"
+  }
+},
+{
+  "type": "node",
+  "id": 12985764423,
+  "lat": 26.2165393,
+  "lon": 127.6775475,
+  "tags": {
+    "bus": "yes",
+    "check_date": "2025-07-07",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "那覇商業高校(松山入口)",
+    "name:ja-Hira": "なはしょうぎょうこうこう（まつやまいりぐち）",
+    "operator": "東京バス",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12985764424,
+  "lat": 26.2166488,
+  "lon": 127.6776170,
+  "tags": {
+    "bus": "yes",
+    "check_date": "2025-07-07",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "那覇商業高校(松山入口)",
+    "name:ja-Hira": "なはしょうぎょうこうこう（まつやまいりぐち）",
+    "operator": "東京バス",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13120419365,
+  "lat": 26.2068262,
+  "lon": 127.6511216,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "那覇空港バスのりば6（南部方面）",
+    "name:en": "Naha Airport 6 (Bus for Southern Area)",
+    "name:ja": "那覇空港バスのりば6（南部方面）",
+    "name:ja-Hira": "なはくうこう ばすのりば6(なんぶほうめん)",
+    "name:ko": "나하공항 버스 정류장6 (남부 지역)",
+    "name:zh-Hans": "那霸机场巴士站6（南部方面）",
+    "name:zh-Hant": "那霸機場巴士站6號（南部方向）",
+    "note": "TK01,TK02,TK03,TK04,95,189,83",
+    "operator": "琉球バス交通;沖縄バス;那覇バス;東京バス",
+    "public_transport": "platform",
+    "ref": "6",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=cff5213a-b08c-4940-88de-cc01ee5c506a;https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=70edc793-005e-4b3d-892c-a712acf7cb2a"
+  }
+},
+{
+  "type": "node",
+  "id": 13350130089,
+  "lat": 26.1008967,
+  "lon": 127.6598520,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "琉球ホテル&リゾート 名城ビーチ",
+    "network": "東京バス",
+    "operator": "東京バス",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13354642771,
+  "lat": 26.1237645,
+  "lon": 127.6651503,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "糸満市役所",
+    "network": "東京バス",
+    "operator": "東京バス",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13566783097,
+  "lat": 26.1936265,
+  "lon": 127.6602834,
+  "tags": {
+    "bus": "yes",
+    "check_date": "2026-02-14",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "赤嶺駅",
+    "name:en": "Akamine station",
+    "name:ja-Hira": "あかみねえき",
+    "note": "TK02ウミカジライナー用",
+    "operator": "東京バス",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14119944578,
+  "lat": 26.2212888,
+  "lon": 127.6741214,
+  "tags": {
+    "bus": "yes",
+    "check_date": "2026-08-24",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "波の上ビーチ（那覇クルーズターミナル）",
+    "name:ja-Hira": "なみのうえびーち（なはくるーずたーみなる）",
+    "operator": "東京バス",
+    "public_transport": "platform",
+    "shelter": "no",
+    "start_date": "2026-08-20"
+  }
+},
+{
+  "type": "node",
+  "id": 14119944579,
+  "lat": 26.2212687,
+  "lon": 127.6743562,
+  "tags": {
+    "bus": "yes",
+    "check_date": "2026-08-24",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "波の上ビーチ（那覇クルーズターミナル）",
+    "name:ja-Hira": "なみのうえびーち（なはくるーずたーみなる）",
+    "operator": "東京バス",
+    "public_transport": "platform",
+    "shelter": "no",
+    "start_date": "2026-08-20"
+  }
+}
+
+  ]
+}

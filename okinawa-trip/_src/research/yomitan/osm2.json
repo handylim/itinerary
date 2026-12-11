@@ -1,0 +1,946 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-05T16:45:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1796941777,
+  "lat": 26.2171877,
+  "lon": 127.6907605,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "牧志",
+    "name:ja": "牧志",
+    "name:ja-Hira": "まきし",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=72ab3364-fea2-4d03-86fd-75e6e1f0238d&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 1805882697,
+  "lat": 26.2179099,
+  "lon": 127.6920648,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "牧志公園前",
+    "name:en": "Makishi Koen Mae",
+    "name:ja-Hira": "まきしこうえんまえ",
+    "public_transport": "platform",
+    "source": "image;Bing,2010-09-26",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=283c1ce5-3106-4f81-b15a-cc357d572df7&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 1806701723,
+  "lat": 26.2139537,
+  "lon": 127.6814902,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "松尾一丁目",
+    "name:ja": "松尾一丁目",
+    "name:ja-Hira": "まつおいっちょうめ",
+    "public_transport": "platform",
+    "source": "image;Bing,2010-09-26",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=8a87c213-6a78-48da-9071-79493c6aaaf6&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 1806709079,
+  "lat": 26.2145719,
+  "lon": 127.6829241,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "松尾一丁目",
+    "name:ja-Hira": "まつおいっちょうめ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=4998b77f-1ba6-488d-9cfc-d60812b40a80&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 1993232502,
+  "lat": 26.4002984,
+  "lon": 127.7584596,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "喜名",
+    "name:en": "Kina",
+    "name:ja": "喜名",
+    "name:ja-Hira": "きな",
+    "name:ja-Latn": "Kina",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "source": "survey",
+    "survey:date": "2012-10-01"
+  }
+},
+{
+  "type": "node",
+  "id": 1993298441,
+  "lat": 26.4052449,
+  "lon": 127.7592645,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "check_date": "2026-03-20",
+    "check_date:bench": "2026-03-20",
+    "check_date:bin": "2026-03-20",
+    "check_date:shelter": "2026-03-20",
+    "check_date:tactile_paving": "2026-03-20",
+    "highway": "bus_stop",
+    "name": "親志入口",
+    "name:en": "Oyashi Iriguchi",
+    "name:ja": "親志入口",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "source": "survey",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2004299621,
+  "lat": 26.4054033,
+  "lon": 127.7549818,
+  "tags": {
+    "name": "やちむんの里",
+    "name:en": "Yomitan Pottery Center",
+    "name:ja": "やちむんの里",
+    "place": "locality",
+    "source": "survey",
+    "survey:date": "2012-10-01"
+  }
+},
+{
+  "type": "node",
+  "id": 2004388458,
+  "lat": 26.3160716,
+  "lon": 127.7548024,
+  "tags": {
+    "name": "デポアイランド",
+    "name:en": "Depot Island",
+    "name:ja": "デポアイランド",
+    "shop": "mall",
+    "source": "survey",
+    "survey:date": "2012-10-01",
+    "website": "https://www.depot-island.co.jp/index.jsp"
+  }
+},
+{
+  "type": "node",
+  "id": 2168814488,
+  "lat": 26.1586274,
+  "lon": 127.6573969,
+  "tags": {
+    "addr:city": "豊見城市",
+    "addr:country": "JP",
+    "addr:full": "沖縄県豊見城市豊崎1-188",
+    "addr:housenumber": "1-188",
+    "addr:place": "豊崎",
+    "addr:postcode": "901-0225",
+    "addr:region": "沖縄県",
+    "name": "沖縄アウトレットモールあしびなー",
+    "name:en": "Okinawa Outlet Mall ASHIBINAA",
+    "name:ja": "沖縄アウトレットモールあしびなー",
+    "name:ko": "오키나와 아웃렛 몰 아시비나",
+    "name:zh": "血拼點ASHIBINAA",
+    "opening_hours": "10:00-20:00",
+    "phone": "+81 120-151-427",
+    "shop": "mall",
+    "website": "https://www.ashibinaa.com/index.html?lang=ja"
+  }
+},
+{
+  "type": "node",
+  "id": 4313911490,
+  "lat": 26.1580333,
+  "lon": 127.6581063,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "アウトレットモールあしびなー前",
+    "name:en": "ASHIBINNA",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4384207894,
+  "lat": 26.1769645,
+  "lon": 127.6412866,
+  "tags": {
+    "name": "ウミカジテラス",
+    "name:en": "UMIKAJI Terrace",
+    "name:ja": "ウミカジテラス",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5413603923,
+  "lat": 26.4062264,
+  "lon": 127.7423141,
+  "tags": {
+    "addr:block_number": "248",
+    "addr:city": "読谷村",
+    "addr:county": "中頭郡",
+    "addr:housenumber": "1",
+    "addr:postcode": "904-0301",
+    "addr:province": "沖縄県",
+    "addr:quarter": "座喜味",
+    "amenity": "restaurant",
+    "cuisine": "sweets",
+    "name": "鶴亀堂ぜんざい",
+    "opening_hours": "Th-Mo 11:00-17:00",
+    "phone": "098-958-1353"
+  }
+},
+{
+  "type": "node",
+  "id": 6833302685,
+  "lat": 26.1766608,
+  "lon": 127.6405881,
+  "tags": {
+    "addr:street": "豊見城市瀬長174-6",
+    "amenity": "cafe",
+    "name": "ウミカジテラス",
+    "name:ja": "幸せのパンケーキ",
+    "name:zh": "幸福鬆餅",
+    "opening_hours": "Su-Fr 10:00-19:30",
+    "phone": "098-851-0009"
+  }
+},
+{
+  "type": "node",
+  "id": 7881486980,
+  "lat": 26.4050166,
+  "lon": 127.7589704,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "親志入口",
+    "name:en": "Oyashi Iriguchi",
+    "public_transport": "platform",
+    "source": "survey",
+    "survey:date": "2012-10-01"
+  }
+},
+{
+  "type": "node",
+  "id": 9446769180,
+  "lat": 26.2188220,
+  "lon": 127.6972614,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "安里一区",
+    "name:ja-Hira": "あさといっく",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/ArrivalSearch?stationSid=6b0f12df-731f-4d77-ae7d-0670ac0002bf"
+  }
+},
+{
+  "type": "node",
+  "id": 9447446028,
+  "lat": 26.2170853,
+  "lon": 127.6957520,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "安里駅前",
+    "name:ja-Hira": "あさとえきまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=e501da20-8330-43b9-8acf-422cb43d6e90&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9486275510,
+  "lat": 26.2171009,
+  "lon": 127.6927558,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "牧志駅前",
+    "name:ja-Hira": "まきしえきまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=5e70cbe0-d205-44a4-b2b4-939a31c8f1ea&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9486300177,
+  "lat": 26.2172000,
+  "lon": 127.6924553,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "牧志駅前",
+    "name:ja-Hira": "まきしえきまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=72dac620-1c5f-47b6-bbf4-4131ad898bd4&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 9494927036,
+  "lat": 26.2178660,
+  "lon": 127.6930844,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "安里",
+    "name:en": "Asato",
+    "name:ja": "安里",
+    "name:ja-Hira": "あさと",
+    "name:ko": "아사토",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "source": "image;Bing,2010-09-26",
+    "tactile_paving": "yes",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=340ccd7e-82b2-40f3-ba4d-768d09c7f1e2&fromType=stationSearch&qrFlag=0",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9494927058,
+  "lat": 26.2179478,
+  "lon": 127.6929848,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "安里",
+    "name:en": "Asato",
+    "name:ja": "安里",
+    "name:ja-Hira": "あさと",
+    "name:ko": "아사토",
+    "public_transport": "platform",
+    "source": "image;Bing,2010-09-26",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=70e0f896-17d5-474e-bd24-265dc5cefb81&fromType=stationSearch&qrFlag=0",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9497547949,
+  "lat": 26.3989758,
+  "lon": 127.7584711,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "喜名",
+    "name:en": "Kina",
+    "name:ja": "喜名",
+    "name:ja-Hira": "きな",
+    "name:ja-Latn": "Kina",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10583834940,
+  "lat": 26.2184606,
+  "lon": 127.6919930,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "牧志公園前",
+    "name:en": "Makishi Koen Mae",
+    "name:ja-Hira": "まきしこうえんまえ",
+    "public_transport": "platform",
+    "shelter": "no",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=52250f2c-e107-4114-9031-c8de08dc3c2d&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10934185931,
+  "lat": 26.2190503,
+  "lon": 127.6948090,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "安里",
+    "name:en": "Asato",
+    "name:ja": "安里",
+    "name:ja-Hira": "あさと",
+    "name:ko": "아사토",
+    "public_transport": "platform",
+    "source": "image;Bing,2010-09-26",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=1b049442-b320-4fcd-84ee-7a8050edb15e&fromType=stationSearch&qrFlag=0",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10943898725,
+  "lat": 26.1933376,
+  "lon": 127.6604023,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "赤嶺駅前",
+    "name:ja-Hira": "あかみねえきまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=64d65367-2dfc-4d18-927d-976c97df74fd&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 10943898799,
+  "lat": 26.1930794,
+  "lon": 127.6602592,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "赤嶺駅前",
+    "name:ja-Hira": "あかみねえきまえ",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=5d91ba89-4d61-47b5-ae90-6cf330bb43b8&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 11433161242,
+  "lat": 26.1584800,
+  "lon": 127.6582380,
+  "tags": {
+    "amenity": "bicycle_rental",
+    "authentication:app": "yes",
+    "brand": "Docomo Bike Share",
+    "brand:ja": "ドコモ・バイクシェア",
+    "brand:website": "https://docomo-cycle.jp/",
+    "brand:wikidata": "Q55533296",
+    "capacity": "7",
+    "fee": "yes",
+    "gbfs:name": "12.沖縄アウトレットモールあしびなー",
+    "gbfs:station_id": "51430",
+    "gbfs:system_id": "docomo-cycle",
+    "name": "沖縄アウトレットモールあしびなー",
+    "name:en": "Ashibinaa (Okinawa Outlet Mall)",
+    "name:ja": "沖縄アウトレットモールあしびなー",
+    "ref": "12"
+  }
+},
+{
+  "type": "node",
+  "id": 11730013144,
+  "lat": 26.2172404,
+  "lon": 127.6912983,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "牧志",
+    "name:ja-Hira": "まきし",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "yes",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=c2ea9190-290c-4d6a-9459-bebeecb34caf&fromType=stationSearch&qrFlag=0",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11733178121,
+  "lat": 26.1764490,
+  "lon": 127.6418215,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "琉球温泉瀬長島ホテル(ウミカジテラス)",
+    "name:ja-Hira": "りゅうきゅうおんせんせながじまほてる",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11736561086,
+  "lat": 26.2188159,
+  "lon": 127.6968267,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "安里一区",
+    "name:ja-Hira": "あさといっく",
+    "public_transport": "platform",
+    "website": "https://www.busnavi-okinawa.com/mobile/Timetable/TimeAndApproach?stationSid=2dc680f7-1ef0-4508-8f1e-eb7d613ede59&fromType=stationSearch&qrFlag=0"
+  }
+},
+{
+  "type": "node",
+  "id": 11743499520,
+  "lat": 26.1578359,
+  "lon": 127.6581946,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "アウトレットモールあしびなー前",
+    "name:en": "ASHIBINNA",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12520078164,
+  "lat": 26.4074004,
+  "lon": 127.7542519,
+  "tags": {
+    "addr:block_number": "2653",
+    "addr:city": "読谷村",
+    "addr:county": "中頭郡",
+    "addr:housenumber": "1",
+    "addr:postcode": "904-0301",
+    "addr:province": "沖縄県",
+    "addr:quarter": "座喜味",
+    "amenity": "cafe",
+    "name": "読谷山窯 金城公房 森の茶屋",
+    "opening_hours": "Mo-Su 12:00-18:00",
+    "outdoor_seating": "no",
+    "phone": "098-958-0800",
+    "website": "https://gallery-morinochaya.jimdofree.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12520078229,
+  "lat": 26.4076328,
+  "lon": 127.7540594,
+  "tags": {
+    "addr:block_number": "2653",
+    "addr:city": "読谷村",
+    "addr:county": "中頭郡",
+    "addr:housenumber": "1",
+    "addr:postcode": "904-0301",
+    "addr:province": "沖縄県",
+    "addr:quarter": "座喜味",
+    "name": "読谷山窯共同売店",
+    "shop": "pottery"
+  }
+},
+{
+  "type": "node",
+  "id": 12520179908,
+  "lat": 26.4082438,
+  "lon": 127.7531513,
+  "tags": {
+    "addr:block_number": "2653",
+    "addr:city": "読谷村",
+    "addr:county": "中頭郡",
+    "addr:housenumber": "1",
+    "addr:postcode": "904-0301",
+    "addr:province": "沖縄県",
+    "addr:quarter": "座喜味",
+    "craft": "pottery",
+    "name": "北窯共同作業所"
+  }
+},
+{
+  "type": "node",
+  "id": 12520179920,
+  "lat": 26.4079180,
+  "lon": 127.7535915,
+  "tags": {
+    "addr:block_number": "2653",
+    "addr:city": "読谷村",
+    "addr:county": "中頭郡",
+    "addr:housenumber": "1",
+    "addr:postcode": "904-0301",
+    "addr:province": "沖縄県",
+    "addr:quarter": "座喜味",
+    "name": "読谷焼 北窯売店",
+    "opening_hours": "Mo-Su 09:30-13:00,14:00-17:30",
+    "phone": "098-958-6488",
+    "shop": "pottery"
+  }
+},
+{
+  "type": "node",
+  "id": 12560348490,
+  "lat": 26.4029275,
+  "lon": 127.7541513,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "親志公民館西",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12623282848,
+  "lat": 26.1579704,
+  "lon": 127.6573823,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "アウトレットモールあしびなー",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12627303039,
+  "lat": 26.1481705,
+  "lon": 127.7247973,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "座喜味",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12627303047,
+  "lat": 26.1456793,
+  "lon": 127.7259774,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "座喜味入口",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12627303049,
+  "lat": 26.1453565,
+  "lon": 127.7259924,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "座喜味入口",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12627303055,
+  "lat": 26.1486663,
+  "lon": 127.7244111,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "座喜味",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12890423261,
+  "lat": 26.4027679,
+  "lon": 127.7437261,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "座喜味",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12890423262,
+  "lat": 26.4026719,
+  "lon": 127.7438058,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "座喜味",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12903832035,
+  "lat": 26.3996672,
+  "lon": 127.7431860,
+  "tags": {
+    "addr:block_number": "2958",
+    "addr:city": "読谷村",
+    "addr:county": "中頭郡",
+    "addr:housenumber": "8",
+    "addr:postcode": "904-0301",
+    "addr:province": "沖縄県",
+    "addr:quarter": "座喜味",
+    "amenity": "restaurant",
+    "cuisine": "noodle",
+    "name": "座喜味そば",
+    "opening_hours": "Sa-We 11:00-16:00",
+    "phone": "090-8290-6849",
+    "website": "https://zakimisoba.com"
+  }
+},
+{
+  "type": "node",
+  "id": 12905376501,
+  "lat": 26.4037639,
+  "lon": 127.7515108,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "座喜味入口",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12905376502,
+  "lat": 26.4037071,
+  "lon": 127.7517713,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "座喜味入口",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13190685604,
+  "lat": 26.1760530,
+  "lon": 127.6402160,
+  "tags": {
+    "amenity": "bicycle_rental",
+    "authentication:app": "yes",
+    "brand": "Docomo Bike Share",
+    "brand:ja": "ドコモ・バイクシェア",
+    "brand:website": "https://docomo-cycle.jp/",
+    "brand:wikidata": "Q55533296",
+    "capacity": "10",
+    "fee": "yes",
+    "gbfs:name": "T-11.瀬長島ウミカジテラス前",
+    "gbfs:station_id": "3994",
+    "gbfs:system_id": "docomo-cycle",
+    "name": "瀬長島ウミカジテラス前",
+    "name:ja": "瀬長島ウミカジテラス前",
+    "ref": "T-11"
+  }
+},
+{
+  "type": "node",
+  "id": 13232845147,
+  "lat": 26.2192588,
+  "lon": 127.6945618,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "安里",
+    "name:en": "Asato",
+    "name:ja": "安里",
+    "name:ja-Hira": "あさと",
+    "name:ko": "아사토",
+    "public_transport": "platform",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13457035928,
+  "lat": 26.3990412,
+  "lon": 127.7568798,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "喜名公民館前",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13566783096,
+  "lat": 26.1936739,
+  "lon": 127.6605047,
+  "tags": {
+    "bus": "yes",
+    "check_date": "2026-02-14",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "赤嶺駅",
+    "name:en": "Akamine station",
+    "name:ja-Hira": "あかみねえき",
+    "network": "東京バス",
+    "note": "TK01ハーレーエクスプレス用",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13566783097,
+  "lat": 26.1936265,
+  "lon": 127.6602834,
+  "tags": {
+    "bus": "yes",
+    "check_date": "2026-02-14",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "赤嶺駅",
+    "name:en": "Akamine station",
+    "name:ja-Hira": "あかみねえき",
+    "note": "TK02ウミカジライナー用",
+    "operator": "東京バス",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 188840514,
+  "center": {
+    "lat": 26.3134363,
+    "lon": 127.7548841
+  },
+  "tags": {
+    "name": "サンセットビーチ",
+    "name:en": "Sunset Beach",
+    "name:ja": "サンセットビーチ",
+    "name:kr": "선셋비치",
+    "natural": "beach",
+    "source": "survey",
+    "surface": "sand",
+    "survey:date": "2012-10-01"
+  }
+},
+{
+  "type": "way",
+  "id": 189820919,
+  "center": {
+    "lat": 26.4069365,
+    "lon": 127.7537374
+  },
+  "tags": {
+    "area": "yes",
+    "name": "やちむんの里",
+    "name:en": "Yomitan Pottery Center",
+    "source": "survey; bing",
+    "survey:date": "2012-10-01",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 537326013,
+  "center": {
+    "lat": 26.1587585,
+    "lon": 127.6569742
+  },
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "豊見城市",
+    "addr:housenumber": "188",
+    "addr:neighbourhood": "豊崎",
+    "addr:postcode": "901-0225",
+    "addr:province": "沖縄県",
+    "facebook": "ashibinaa",
+    "instagram": "ashibinaa_outlet",
+    "landuse": "retail",
+    "name": "沖縄アウトレットモール あしびなー",
+    "name:en": "Okinawa Outlet Mall ASHIBINAA",
+    "name:ja": "沖縄アウトレットモール あしびなー",
+    "name:ko": "오키나와 아울렛 몰 아시비나",
+    "name:zh-Hans": "冲绳奥特莱斯购物中心 Ashibinaa",
+    "name:zh-Hant": "沖繩奧特萊斯購物中心 Ashibinaa",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "operator": "大和情報サービス",
+    "source": "local knowledge;survey",
+    "source:geometry": "GSImaps/std",
+    "start_date": "2002",
+    "website": "https://www.ashibinaa.com/",
+    "wikidata": "Q11552597",
+    "wikipedia": "ja:沖縄アウトレットモール・あしびなー"
+  }
+},
+{
+  "type": "way",
+  "id": 1016587971,
+  "center": {
+    "lat": 26.1764105,
+    "lon": 127.6406630
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "瀬長島ウミカジテラス",
+    "name:en": "Senaga Island Umikaji Terrace"
+  }
+},
+{
+  "type": "way",
+  "id": 1353097874,
+  "center": {
+    "lat": 26.4086176,
+    "lon": 127.7532561
+  },
+  "tags": {
+    "building": "industrial",
+    "kiln": "pottery",
+    "name": "読谷山焼北窯"
+  }
+},
+{
+  "type": "relation",
+  "id": 18763952,
+  "center": {
+    "lat": 26.1848157,
+    "lon": 127.6550860
+  },
+  "tags": {
+    "colour": "red",
+    "description": "那覇空港国内線ターミナル発イーアス沖縄豊崎行き",
+    "from": "那覇空港国内線ターミナル",
+    "name": "空港あしびなー線",
+    "network": "市外線",
+    "operator": "那覇バス",
+    "public_transport:version": "2",
+    "ref": "95",
+    "route": "bus",
+    "to": "イーアス沖縄豊崎",
+    "type": "route",
+    "via": "アウトレットモールあしびなー"
+  }
+}
+
+  ]
+}

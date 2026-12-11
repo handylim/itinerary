@@ -1,0 +1,6 @@
+[out:json][timeout:60];
+(
+  relation["route"="monorail"](26.19,127.64,26.235,127.73);
+  node["railway"~"station|halt"]["monorail"="yes"](26.19,127.64,26.235,127.73);
+);
+out geom;

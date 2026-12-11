@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+    <html lang="ja">
+
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+        <meta property="og:title" content="世界遺産 文化遺産オンライン">
+    <meta property="og:url" content="https://online.bunka.go.jp/special_content/component/65">
+        <meta name="twitter:site" content="@bunkaisanonline">
+
+    <title>世界遺産 文化遺産オンライン </title>
+
+    <link rel="icon" href="/img/icon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/app.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel= "stylesheet" href= "https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;700&display=swap" integrity= "sha384-RhTuZFjBV85DGlh/epLeCmkcC3rCz71mPp3NdBgKcLs/RRJenCEBrMVJSA+aAtHj" crossorigin= "anonymous" >
+
+    <link rel="stylesheet" type="text/css" href="https://online.bunka.go.jp/css/vendor.min.css">
+    <link rel="stylesheet" type="text/css" href="https://online.bunka.go.jp/css/module.css">
+
+            <script type='text/javascript' nonce="PdYONzlAb7g9rfA8THEhP8vVpEw8hHWG">
+            var isHeritageInMap = false;
+        </script>
+    
+        
+            <link rel="stylesheet" type="text/css" href="https://online.bunka.go.jp/css/special_content/common.css">
+
+            
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-16394DB1Y7"></script>
+    <script type="text/javascript" src="/js/googleAnalytics.js"></script>
+    <meta name="google-site-verification" content="dnsnkRPaDzf5xI0p_puuTd-fyLG0xvvaGHe2gEO7ixw" />
+</head>
+
+
+<body>
+    <div class="g-wrapper" id="top">
+                <div id="search" role="dialog" aria-hidden="true" aria-modal="true" data-accordion-control='{"states":"search"}'>
+    <div class="g-search">
+        <p class="g-search_h">検索</p>
+        <form method="POST" action="/heritages/relatedsearch" role="search"><input type="hidden" name="_token" value="nEcBLDPsMtFIbasGKINygWW0o1Q9P9CF0u5gd3GW">
+        <input class="g-input g-search_input" type="text" name="freetext" id="freetext" placeholder="フリーワードで作品を検索">
+        <button class="g-search_submit" type="submit" aria-label="検索する"><i class="g-i g-i-search" aria-hidden="true"></i></button>
+        <p class="g-search_link"><a href="https://online.bunka.go.jp/heritages/detail_search">さらに詳細検索</a></p>
+        </form>
+    </div>
+</div>
+        <header class="g-header">
+    <div class="g-header_inner g-container--md">
+      <h1 class="g-header_logo">
+        <a href="/"><img src="https://online.bunka.go.jp/img/logo2.svg" width="204" height="113" alt="文化遺産オンライン" /></a>
+      </h1>
+      <div class="g-header_nav g-hidden--smo">
+        <ul class="g-menu">
+          <li>
+            <button class="g-menu_search" type="button" aria-expanded="false" aria-controls="search"><i class="g-i g-i-search" aria-hidden="true"></i></button>
+          </li>
+          <li><a href="https://online.bunka.go.jp/about">このサイトについて</a></li>
+          <li>
+                            <a href="/events/changelanguage/en"><i class="g-i g-i-lang" aria-hidden="true"></i>>English</a>
+                      </li>
+        </ul>
+  
+        <nav class="g-nav">
+          <ul class="g-nav_lv01">
+            <li class="g-nav_lv01Item"><a href="/heritages/search/result" class="g-nav_lv01Btn" aria-current="">作品一覧<span aria-hidden="true">Collection List</span></a></li>
+            <li class="g-nav_lv01Item">
+                            <button class="g-nav_lv01Btn" type="button" aria-expanded="false" aria-controls="gNavSubMenu01" data-accordion-trigger='{"group":"g-nav"}' >カテゴリで見る<span aria-hidden="true">Gallery</span></button>
+              <div class="g-nav_lv01SubMenu" id="gNavSubMenu01" role="region" aria-hidden="true">
+                <div class="g-container">
+                  <ul class="g-nav_lv02">
+                      <li class="g-nav_lv02Item"><a href="/heritages/classification/" class="g-nav_lv02Btn" aria-current="">文化財体系から見る</a></li>
+                      <li class="g-nav_lv02Item"><a href="/heritages/era/" class="g-nav_lv02Btn" aria-current="">時代から見る</a></li>
+                      <li class="g-nav_lv02Item"><a href="/heritages/genre/" class="g-nav_lv02Btn" aria-current="">分野から見る</a></li>
+                      <li class="g-nav_lv02Item"><a href="/heritages/region/" class="g-nav_lv02Btn" aria-current="">地域から見る</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="g-nav_lv01Item">
+                                <button class="g-nav_lv01Btn" type="button" aria-expanded="false" aria-controls="gNavSubMenu02" data-accordion-trigger='{"group":"g-nav"}' aria-current="page" >世界遺産と無形文化遺産<span aria-hidden="true">World Heritage and <br class="g-hidden--smo">Intangible Cultural Heritage </span></button>
+                <div class="g-nav_lv01SubMenu" id="gNavSubMenu02" role="region" aria-hidden="true">
+                  <div class="g-container">
+                    <ul class="g-nav_lv02">
+                        <li class="g-nav_lv02Item"><a href="/special_content/world/" class="g-nav_lv02Btn" aria-current="">世界遺産</a></li>
+                        <li class="g-nav_lv02Item"><a href="/special_content/intangible/" class="g-nav_lv02Btn" aria-current="">無形文化遺産</a></li>
+                        <li class="g-nav_lv02Item"><a href="/special_content/movie/" class="g-nav_lv02Btn" aria-current="">動画で見る無形の文化財</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+              <li class="g-nav_lv01Item">
+                                <button class="g-nav_lv01Btn" type="button" aria-expanded="false" aria-controls="gNavSubMenu03" data-accordion-trigger='{"group":"g-nav"}'  >全国の美術館・博物館 <span aria-hidden="true">Museum List </span></button>
+                <div class="g-nav_lv01SubMenu" id="gNavSubMenu03" role="region" aria-hidden="true">
+                  <div class="g-container">
+                    <ul class="g-nav_lv02">
+                        <li class="g-nav_lv02Item"><a href="/museums/" class="g-nav_lv02Btn" aria-current="">美術館・博物館一覧</a></li>
+                        <li class="g-nav_lv02Item"><a href="/events/search" class="g-nav_lv02Btn" aria-current="">今月のみどころ</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </nav>
+      </div>
+    </div>
+  </header>
+  
+            
+            <button class="g-gNav_btn g-hidden--md" type="button" aria-expanded="false" aria-controls="g-gNav" aria-label="グローバルナビゲーションを開閉する"><span></span></button>
+<div class="g-gNav g-hidden--md" id="g-gNav" role="dialog" aria-hidden="true" aria-modal="true" data-accordion-control='{"states":"no-close cover g-nav"}'>
+    <div class="g-gNav_head">
+        <p class="g-gNav_lang">
+                            <a href="/events/changelanguage/en"><i class="g-i g-i-lang" aria-hidden="true"></i>>English</a>
+                    </p>
+    </div>
+    <div class="g-gNav_body g-container">
+        <form class="g-gNav_top" method="POST" action="/heritages/relatedsearch" id="HeritageSearchInf" role="search"><input type="hidden" name="_token" value="nEcBLDPsMtFIbasGKINygWW0o1Q9P9CF0u5gd3GW">
+        <div class="g-gNav_search">
+            <input type="text" name="freetext" id="freetext" placeholder="フリーワードで作品を検索">
+            <button type="submit" aria-label="検索する"><i class="g-i g-i-search" aria-hidden="true"></i></button>
+        </div>
+        <p class="g-align-r"><a href="https://online.bunka.go.jp/heritages/detail_search">さらに詳細検索</a></p>
+        </form>
+
+        <div class="g-gNav_l">
+            <ul class="g-gNav_block">
+                <li><a href="/">トップ</a></li>
+                <li><a href="/heritages/search/result">作品一覧</a></li>
+                <li><a href="/heritages/classification/">カテゴリで見る</a></li>
+                <li><a href="/special_content/world/">世界遺産と無形文化遺産</a></li>
+                <li><a href="/museums/">全国の美術館・博物館</a></li>
+            </ul>
+            <ul class="g-gNav_block">
+                <li><a href="/special_content/world/">世界遺産</a></li>
+                <li><a href="/special_content/intangible/">無形文化遺産</a></li>
+                <li><a href="/special_content/movie/">動画で見る無形の文化財</a></li>
+            </ul>
+        </div>
+        <div class="g-gNav_r">
+            <ul class="g-gNav_block">
+                <li>
+                    <a href="/about/related_documents">媒体資料・関連記事等</a>
+                </li>
+                <li><a href="https://archive.bunka.go.jp/" target="_blank" rel="noopener">博物館、美術館の皆さまへ</a></li>
+                <li><a href="/about/greeting">文化庁よりご挨拶</a></li>
+                <li><a href="/events/search">今月のみどころ</a></li>
+                <li><a href="/events/information">お知らせ一覧</a></li>
+                <li><a href="/about/">ヘルプ</a></li>
+                <li><a href="/about/">このサイトについて</a></li>
+                <li><a href="/about/link">関連サイトリンク</a></li>
+                <li><a href="/help/sitemap">サイトマップ</a></li>
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSd-cCTC69XqxuG1-6IXTkPPZ-gRWIvKwfgZz_vBWxO58Ai7hA/viewform" target="_blank" rel="noopener">サイトのご意見はこちら</a></li>
+                            </ul>
+        </div>
+        <div class="g-gNav_r">
+            <div class="g-gNav_block g-gNav_block-lg">
+                <p><a href=/db/" class="g-link" target="_blank" rel="noopener"><span>文化遺産データベース</span><i class="g-i g-i-blank" aria-hidden="true"></i></a></p>
+                <p class="g-mt-10"><a class="g-link" href="https://kunishitei.bunka.go.jp/" target="_blank" rel="noopener"><span>国指定文化財等データベース</span><i class="g-i g-i-blank" aria-hidden="true"></i></a></p>
+            </div>
+        </div>
+    </div>
+</div>
+            <div class="g-contents">
+  <main class="g-main">
+    <div class="g-container">
+      <div class="g-h g-h-bordered">
+        <p class="g-h_el">世界遺産と無形文化遺産</p>
+      </div>
+      <nav class="g-localNav">
+    <ul>
+      <li>
+          <a href="/special_content/world/" aria-current="page">世界遺産</a>
+      </li>
+      <li>
+          <a href="/special_content/intangible/" >無形文化遺産</a>
+      </li>
+      <li>
+          <a href="/special_content/movie/" >動画で見る無形の文化財</a>
+      </li>
+    </ul>
+  </nav>
+        
+        <div class="g-title">
+          <h1>玉陵</h1>
+          <p class="g-title_ruby">たまうどぅん</p>
+        </div>
+        <div class="extraInfo">
+          <p></p>
+        </div>
+                <div class="g-full--smo g-albumArea g-albumArea-nav g-album-copyright">
+          <div class="g-carousel g-album g-album-nav">
+            <div class="swiper g-carousel_container">
+              <ul class="swiper-wrapper g-carousel_wrapper">
+                                  <li class="swiper-slide g-carousel_slide" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none;">
+                    <img src="/heritage/43967/_364441/43967_364441279988418050527_900.jpg" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none; pointer-events: none;" />
+                                      </li>
+                                  <li class="swiper-slide g-carousel_slide" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none;">
+                    <img src="/heritage/43967/_364441/43967_364441126220778543298_900.jpg" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none; pointer-events: none;" />
+                                      </li>
+                                  <li class="swiper-slide g-carousel_slide" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none;">
+                    <img src="/heritage/43967/_364441/43967_364441676730285850764_900.jpg" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none; pointer-events: none;" />
+                                      </li>
+                              </ul>
+            </div>
+            <button class="swiper-button-prev g-carousel_prev" type="button"></button>
+            <button class="swiper-button-next g-carousel_next" type="button"></button>
+          </div>
+          <div class="g-albumArea_extra">
+            <button class="g-albumArea_btn" type="button" aria-expanded="false" aria-controls="albumModal"><i class="g-i g-i-time-machine" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <div class="g-carousel g-thumbList g-thumbList-wide" data-thumb-list='{"slidesPerView":8}'>
+          <div class="swiper g-carousel_container">
+            <ul class="swiper-wrapper g-carousel_wrapper">
+                                <li class="swiper-slide g-carousel_slide" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none;">
+                      <img src="/heritage/43967/_364441/43967_364441279988418050527_900.jpg" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none; pointer-events: none;" />
+                                        </li>
+                                <li class="swiper-slide g-carousel_slide" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none;">
+                      <img src="/heritage/43967/_364441/43967_364441126220778543298_900.jpg" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none; pointer-events: none;" />
+                                        </li>
+                                <li class="swiper-slide g-carousel_slide" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none;">
+                      <img src="/heritage/43967/_364441/43967_364441676730285850764_900.jpg" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none; pointer-events: none;" />
+                                        </li>
+                          </ul>
+          </div>
+          <button class="swiper-button-prev g-carousel_prev" type="button"></button>
+          <button class="swiper-button-next g-carousel_next" type="button"></button>
+        </div>
+                <div class="g-btnGroup g-btnGroup-h">
+          <div class="g-btnGroup_inner">
+            <a href="https://online.bunka.go.jp/heritages/time_machine?language=ja&amp;assocWorldId=65&amp;assoc=1">
+              <button class="g-btn g-btn-def timeMachineBtn" type="button"><span class="g-btn_inner"><i class="g-i g-i-time-machine g-btn_i" aria-hidden="true"></i><span class="g-btn_label">タイムマシンナビで関連作品を見る</span></span></button>
+            </a>
+          </div>
+        </div>
+                <div class="g-layout g-layout-b g-section">
+          <div class="g-layout_l">
+            <section>
+              <div class="g-h g-h-2 g-mb-0">
+                <h2 class="g-h_el">主情報</h2>
+              </div>
+              <dl class="g-dataGrid g-breakAll">
+                  <dt>記載物件名</dt>
+                  <dd>玉陵</dd>
+                                                  </dl>
+            </section>
+                      </div>
+          <div class="g-layout_r">
+            <section>
+              <div class="g-h g-h-2">
+                <h2 class="g-h_el">解説</h2>
+              </div>
+              <div class="g-textBlock">
+                <p></p>
+              </div>
+                              <section class="g-section-xs">
+                  <div class="g-h g-h-3">
+                    <h3 class="g-h_el">詳細解説</h3>
+                  </div>
+                  <div class="g-textBlock">
+                    <p>　1501年頃に第二尚氏王統の陵墓として造営されました。国王が祖先崇拝信仰を国内統治に利用するために、墓を造ったと推測されています。前面にレリーフが施された高欄がめぐり、墓室は三室に分かれ、中室には洗骨前の遺骸、東室には洗骨後の王と王妃を安置、西室は王族などを納骨するなど各室ごとに機能が異なっています。   　墓庭は、ほぼ中央部で東西に二分され、清めのためのサンゴ片が敷かれています。16世紀初頭の琉球地方において確立された独自の石造建物の意匠を示す貴重な事例です。   </p>
+                  </div>
+                </section>
+                          </section>
+                        </div>
+        </div>
+            <div class="g-btnGroup g-btnGroup-v--smo g-btnGroup-h--md">
+        <div class="g-btnGroup_inner">
+                    <p><a class="g-btn g-btn-def" href="https://online.bunka.go.jp/special_content/hlink9"><span class="g-btn_inner"><span class="g-btn_label">一覧に戻る</span></span></a></p>
+        </div>
+      </div>
+      <!--SNS-->
+      <div class="g-snsArea">
+        <button class="g-snsArea_trigger" type="button" aria-expanded="false" aria-controls="snsButtons"><i class="g-i g-i-share" aria-hidden="true"></i></button>
+        <div class="g-snsArea_region" id="snsButtons" role="region" aria-hidden="true">
+          <div class="g-snsArea_buttons">
+            <button class="g-snsArea_btn" type="button" data-sns-facebook><i class="g-i g-i-facebook" aria-hidden="true"></i><span class="g-clip">シェア</span></button>
+            <button class="g-snsArea_btn" type="button" data-sns-twitter><i class="g-i g-i-twitter" aria-hidden="true"></i><span class="g-clip">ツイート</span></button>
+          </div>
+        </div>
+      </div>
+      <!--/SNS-->
+    </div>
+    <!--モーダル-->
+    <div id="albumModal" role="dialog" aria-hidden="true" aria-modal="true" data-accordion-control='{"states":"album"}'>
+      <div class="g-carousel g-albumModal">
+        <div class="swiper g-carousel_container">
+          <ul class="swiper-wrapper g-carousel_wrapper">
+                          <li class="swiper-slide g-carousel_slide" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none;">
+                <img src="/heritage/43967/_364441/43967_364441279988418050527_900.jpg"  oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none; pointer-events: none;" />
+              </li>
+                          <li class="swiper-slide g-carousel_slide" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none;">
+                <img src="/heritage/43967/_364441/43967_364441126220778543298_900.jpg"  oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none; pointer-events: none;" />
+              </li>
+                          <li class="swiper-slide g-carousel_slide" oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none;">
+                <img src="/heritage/43967/_364441/43967_364441676730285850764_900.jpg"  oncontextmenu="return false" style="-webkit-user-select: none; -webkit-touch-callout: none; pointer-events: none;" />
+              </li>
+                      </ul>
+        </div>
+        <button class="swiper-button-prev g-carousel_prev" type="button"></button>
+        <button class="swiper-button-next g-carousel_next" type="button"></button>
+      </div>
+    </div>
+    <!--/モーダル-->
+    <!--breadcrumb-->
+    <nav class="g-breadcrumb" aria-label="breadcrumb">
+      <div class="g-container">
+        <ol itemscope itemtype="http://schema.org/BreadcrumbList">
+          <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="https://online.bunka.go.jp" aria-label="1"><span itemprop="name">トップ</span></a>
+            <meta itemprop="position" content="1">
+          </li>
+          <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="https://online.bunka.go.jp/special_content/world" aria-label="2"><span itemprop="name">世界遺産と無形文化遺産</span></a>
+            <meta itemprop="position" content="2">
+          </li>
+          <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="https://online.bunka.go.jp/special_content/world" aria-level="3"><span itemprop="name">世界遺産</span></a>
+            <meta itemprop="position" content="3">
+          </li>
+          <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <span aria-level="4" aria-current="page"><span itemprop="name">玉陵</span></span>
+            <meta itemprop="position" content="4">
+          </li>
+        </ol>
+      </div>
+    </nav>
+    <!--/breadcrumb-->
+  </main>
+</div>
+
+            <footer class="g-footer">
+    <div class="g-footer_inner g-container">
+        <div class="g-footer_block1"><a href="/"><img src="https://online.bunka.go.jp/img/logo.svg" width="193" height="202" alt="文化遺産オンライン" /></a></div>
+        <div class="g-footer_block2">
+            <ul>
+                <li>
+                    <a href="/heritages/search/">作品一覧</a>
+                </li>
+                <li>
+                    <a href="/heritages/genre">カテゴリで見る</a>
+                </li>
+                <li>
+                    <a href="/special_content/world">世界遺産と無形文化遺産</a>
+                </li>
+                <li>
+                    <a href="/museums/">全国の美術館・博物館</a>
+                </li>
+            </ul>
+        </div>
+        <div class="g-footer_block3">
+            <ul>
+                <li>
+                    
+                    <a href="https://online.bunka.go.jp/heritages/time_machine?language=ja"><span class="g-footer_globe"><img src="https://online.bunka.go.jp/img/globe.png" alt="">日本列島タイムマシンナビ</span></a>
+                </li>
+            </ul>
+            <div class="g-footer_blockInner">
+                <ul>
+                    <li>
+                        <a href="/special_content/world/">世界遺産</a>
+                    </li>
+                    <li>
+                        <a href="/special_content/intangible/">無形文化遺産</a>
+                    </li>
+                    <li>
+                        <a href="/special_content/movie/">動画で見る無形の文化財</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="g-footer_block4">
+            <ul>
+                <li>
+                    <a href="/about/related_documents">媒体資料・関連記事等</a>
+                </li>
+                <li>
+                    <a href="https://archive.bunka.go.jp">博物館、美術館の皆さまへ</a>
+                </li>
+                <li>
+                    <a href="/about/greeting">文化庁よりご挨拶</a>
+                </li>
+                <li>
+                    <a href="/events/search">今月のみどころ</a>
+                </li>
+                <li>
+                    <a href="/events/information">お知らせ一覧</a>
+                </li>
+                <li>
+                    <a href="/about/">ヘルプ</a>
+                </li>
+                <li>
+                    <a href="/about/">このサイトについて</a>
+                </li>
+                <li>
+                    <a href="/about/link">関連サイトリンク</a>
+                </li>
+                <li>
+                    <a href="/help/sitemap">サイトマップ</a>
+                </li>
+                                <li>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSd-cCTC69XqxuG1-6IXTkPPZ-gRWIvKwfgZz_vBWxO58Ai7hA/viewform" target="_blank" rel="noopener">サイトのご意見はこちら</a>
+                </li>
+                            </ul>
+        </div>
+        <div class="g-footer_block5">
+            <ul>
+                <li><a class="g-link" href="/db/" target="_blank" rel="noopener"><span>文化遺産データベース</span><i class="g-i g-i-blank" aria-hidden="true"></i></a></li>
+                <li><a class="g-link" href="https://kunishitei.bunka.go.jp/" target="_blank" rel="noopener"><span>国指定文化財等データベース</span><i class="g-i g-i-blank" aria-hidden="true"></i></a></li>
+            </ul>
+            <ul class="g-footer_bannerList">
+                <li><a href="/heritages/time_machine?eraCds=68" target="_blank" rel="noopener"><img src="https://online.bunka.go.jp/img/banner-06.png" width="275" height="50" alt="昭和100年" /></a></li>
+                <li><a href="https://jpsearch.go.jp/" target="_blank" rel="noopener"><img src="https://online.bunka.go.jp/img/banner-01.png" width="275" height="50" alt="JAPAN SEARCH" /></a></li>
+                                                <li><a href="https://www.bunka.go.jp/" target="_blank" rel="noopener"><img src="/img/banner-02.png" width="275" height="50" alt="文化庁" /></a></li>
+                <li><a href="https://cb.bunka.go.jp/ja" target="_blank" rel="noopener"><img src="https://online.bunka.go.jp/img/banner-03.png" width="275" height="50" alt="文化財デジタルコンテンツダウンロード機能" /></a></li>
+                <li><a href="https://japan-heritage.bunka.go.jp/ja/" target="_blank" rel="noopener"><img src="https://online.bunka.go.jp/img/banner-05.png" width="275" height="50" alt="日本遺産ポータルサイト" /></a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+<div class="g-copyright g-container">
+    <p>文化庁　〒602-8959　京都府京都市上京区下長者町通新町西入藪之内町85番4</p>
+    <p>(C) The Agency for Cultural Affairs</p>
+</div>
+<p class="g-back-to-top"><a href="#" data-scroll><i class="g-i g-i-back-to-top" aria-hidden="true"></i></a></p>
+            </div>
+    <div class="g-modal" aria-hidden="true">
+    <div class="g-modal_backdrop"></div>
+    <div class="g-modal_spacer"></div>
+    <div class="g-modal_content">
+        <button class="g-modal_close" type="button" aria-label="モーダルを閉じる"><i class="g-i g-i-close" aria-hidden="true"></i></button>
+    </div>
+    <div class="g-modal_spacer"></div>
+    <button class="g-modal_close2" type="button" aria-label="モーダルを閉じる"><i class="g-i g-i-close" aria-hidden="true"></i></button>
+</div>
+    <div class="g-loading">
+    <div class="g-loading_el"></div>
+</div>
+
+    <script type="text/javascript" src="https://online.bunka.go.jp/js/vendor.min.js"></script>
+    <script type="text/javascript" src="https://online.bunka.go.jp/js/main.js"></script>
+    
+    </body>
+</html>

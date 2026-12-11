@@ -1,0 +1,6 @@
+**Changed on 11 Dec** (the guide's notes, and three lines of the plan):
+
+1. **The guide's notes at every stop.** Each place that has something to show now carries what a guide would say on arrival and the points to look for there: two to four on the page shown in the chat, two to six on the saved pages, the same in `okinawa-itinerary.md` and at the end of each day of `THINGS-TO-REMEMBER.md`. 32 stops have notes; rides, bus stops and the steps of coming and going have none, on purpose. Every fact comes from a checked source: seven new research reports (N0 to N6), each quote looked for again on its page by a script. Candidates that the research refuted were left out, and three lines of the plan were corrected (below).
+2. **Sun 13: no pedestrian zone on Kokusai-dori.** The shopping-street federation has called off the Sunday transit mall for 13 Dec because bad weather is expected. The step is now "Kokusai-dori: the Miracle Mile"; the walk goes through the covered market streets south of it. The day keeps its order.
+3. **Two wordings.** The walls along the Kinjo stone road are "old stone walls" (no official page names the material). Tsuboya has about fifty kilns, shops and cafés, some twenty of them potteries, and the old kiln 南ヌ窯 is no longer fired.
+

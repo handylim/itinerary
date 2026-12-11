@@ -1,0 +1,71 @@
+{
+ "type": "FeatureCollection",
+ "name": "naha_city_center",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [127.68789, 26.21618]
+   },
+   "properties": {
+    "name": "Naha city center",
+    "name_ja": "那覇市中心部",
+    "kind": "city_center",
+    "description": "Downtown core of Naha, capital of Okinawa Prefecture: length-wise midpoint of Kokusai-dori street (between the Prefectural Office and Makishi)."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [127.68098, 26.21236]
+   },
+   "properties": {
+    "name": "Okinawa Prefectural Office",
+    "name_ja": "沖縄県庁",
+    "kind": "landmark",
+    "description": "Seat of the prefectural government (Izumizaki, Naha)."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [127.67915, 26.21232]
+   },
+   "properties": {
+    "name": "Naha City Hall",
+    "name_ja": "那覇市役所",
+    "kind": "landmark",
+    "description": "Naha municipal government (Sakurazaki 1-1-1)."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [127.68439, 26.2104]
+   },
+   "properties": {
+    "name": "Naha City - area center",
+    "name_ja": "那覇市 図形中心",
+    "kind": "polygon_centroid",
+    "description": "Area centroid of the Naha City polygon (MLIT administrative boundary)."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [127.80557, 26.33436]
+   },
+   "properties": {
+    "name": "Okinawa City Hall",
+    "name_ja": "沖縄市役所",
+    "kind": "other",
+    "description": "Okinawa City (Koza) is a different city in the middle of Okinawa Island, not the prefectural capital."
+   }
+  }
+ ]
+}

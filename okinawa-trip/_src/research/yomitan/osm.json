@@ -1,0 +1,600 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-05T16:35:44Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1993232488,
+  "lat": 26.3187978,
+  "lon": 127.7594770,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "桑江",
+    "name:en": "Kuwae",
+    "name:ja": "桑江",
+    "public_transport": "platform",
+    "source": "survey",
+    "survey:date": "2012-10-01"
+  }
+},
+{
+  "type": "node",
+  "id": 1993232522,
+  "lat": 26.3146425,
+  "lon": 127.7579883,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "美浜アメリカンビレッジ南口",
+    "name:en": "Mihama American Village South Entrance",
+    "name:ja": "美浜アメリカンビレッジ南口",
+    "name:ja-Hira": "みはまあめりかんびれっじみなみぐち",
+    "public_transport": "platform",
+    "source": "survey",
+    "survey:date": "2012-10-01"
+  }
+},
+{
+  "type": "node",
+  "id": 2004299621,
+  "lat": 26.4054033,
+  "lon": 127.7549818,
+  "tags": {
+    "name": "やちむんの里",
+    "name:en": "Yomitan Pottery Center",
+    "name:ja": "やちむんの里",
+    "place": "locality",
+    "source": "survey",
+    "survey:date": "2012-10-01"
+  }
+},
+{
+  "type": "node",
+  "id": 2004388458,
+  "lat": 26.3160716,
+  "lon": 127.7548024,
+  "tags": {
+    "name": "デポアイランド",
+    "name:en": "Depot Island",
+    "name:ja": "デポアイランド",
+    "shop": "mall",
+    "source": "survey",
+    "survey:date": "2012-10-01",
+    "website": "https://www.depot-island.co.jp/index.jsp"
+  }
+},
+{
+  "type": "node",
+  "id": 3990037619,
+  "lat": 26.3191597,
+  "lon": 127.7596897,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "桑江",
+    "name:en": "Kuwae",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4312312491,
+  "lat": 26.3173758,
+  "lon": 127.7569691,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "美浜アメリカンビレッジ北口",
+    "name:zh": "沖繩 美國村下車點"
+  }
+},
+{
+  "type": "node",
+  "id": 5274870983,
+  "lat": 26.4066108,
+  "lon": 127.7421221,
+  "tags": {
+    "information": "map",
+    "name": "座喜味城跡公園案内",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5274870984,
+  "lat": 26.4065748,
+  "lon": 127.7421308,
+  "tags": {
+    "information": "board",
+    "name": "座喜味城跡",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5275101387,
+  "lat": 26.4113608,
+  "lon": 127.7411766,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "stele",
+    "name": "座喜味城跡公園"
+  }
+},
+{
+  "type": "node",
+  "id": 5275101388,
+  "lat": 26.4112953,
+  "lon": 127.7412618,
+  "tags": {
+    "information": "map",
+    "name": "座喜味城跡公園案内",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5275101403,
+  "lat": 26.4101362,
+  "lon": 127.7407314,
+  "tags": {
+    "information": "map",
+    "name": "座喜味城跡公園案内",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5275101515,
+  "lat": 26.4107410,
+  "lon": 127.7409983,
+  "tags": {
+    "information": "map",
+    "name": "座喜味城跡公園案内",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5275101516,
+  "lat": 26.4097116,
+  "lon": 127.7414958,
+  "tags": {
+    "information": "map",
+    "name": "座喜味城跡公園案内",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5275102210,
+  "lat": 26.4076973,
+  "lon": 127.7418110,
+  "tags": {
+    "information": "board",
+    "name": "国指定史跡 座喜味城跡",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5275102330,
+  "lat": 26.4069754,
+  "lon": 127.7421359,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "stele",
+    "name": "史跡 座喜味城跡"
+  }
+},
+{
+  "type": "node",
+  "id": 5599694022,
+  "lat": 26.3149947,
+  "lon": 127.7606336,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "美浜アメリカンビレッジ入口",
+    "name:en": "Mihama American Village iriguchi",
+    "name:ja": "美浜アメリカンビレッジ入口",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5599933722,
+  "lat": 26.3147157,
+  "lon": 127.7611347,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "美浜アメリカンビレッジ入口",
+    "name:en": "Mihama American Village iriguchi",
+    "name:ja": "美浜アメリカンビレッジ入口",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10302021125,
+  "lat": 26.3057622,
+  "lon": 127.7632972,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "北谷",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10302021155,
+  "lat": 26.3062729,
+  "lon": 127.7632512,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "北谷",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11593408556,
+  "lat": 26.3099105,
+  "lon": 127.7620102,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "桑江中学校入口",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12519601728,
+  "lat": 26.4110352,
+  "lon": 127.7522203,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "シーレイク座喜味",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12640975506,
+  "lat": 26.3274750,
+  "lon": 127.7691827,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "北谷町老人福祉センター前",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12640975508,
+  "lat": 26.3273153,
+  "lon": 127.7692457,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "北谷町老人福祉センター前",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12640975522,
+  "lat": 26.3270647,
+  "lon": 127.7643061,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "北谷高校入口",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12640975525,
+  "lat": 26.3269541,
+  "lon": 127.7641124,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "北谷高校入口",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12874723639,
+  "lat": 26.3950804,
+  "lon": 127.7256952,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "読谷診療所前",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12874723640,
+  "lat": 26.3950412,
+  "lon": 127.7258509,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "読谷診療所前",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12887865807,
+  "lat": 26.4037007,
+  "lon": 127.7358959,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "イオンタウン読谷座喜味",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12890423261,
+  "lat": 26.4027679,
+  "lon": 127.7437261,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "座喜味",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12890423262,
+  "lat": 26.4026719,
+  "lon": 127.7438058,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "座喜味",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12901440674,
+  "lat": 26.3967082,
+  "lon": 127.7419627,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "読谷中学校前",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12901440679,
+  "lat": 26.3966121,
+  "lon": 127.7416658,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "読谷中学校前",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12904004098,
+  "lat": 26.3956004,
+  "lon": 127.7437306,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "読谷村役場",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12904033406,
+  "lat": 26.3958607,
+  "lon": 127.7439424,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "読谷村役場",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12905376501,
+  "lat": 26.4037639,
+  "lon": 127.7515108,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "座喜味入口",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12905376502,
+  "lat": 26.4037071,
+  "lon": 127.7517713,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "座喜味入口",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "way",
+  "id": 188840514,
+  "center": {
+    "lat": 26.3134363,
+    "lon": 127.7548841
+  },
+  "tags": {
+    "name": "サンセットビーチ",
+    "name:en": "Sunset Beach",
+    "name:ja": "サンセットビーチ",
+    "name:kr": "선셋비치",
+    "natural": "beach",
+    "source": "survey",
+    "surface": "sand",
+    "survey:date": "2012-10-01"
+  }
+},
+{
+  "type": "way",
+  "id": 189820919,
+  "center": {
+    "lat": 26.4069365,
+    "lon": 127.7537374
+  },
+  "tags": {
+    "area": "yes",
+    "name": "やちむんの里",
+    "name:en": "Yomitan Pottery Center",
+    "source": "survey; bing",
+    "survey:date": "2012-10-01",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 218648820,
+  "center": {
+    "lat": 26.4084583,
+    "lon": 127.7417167
+  },
+  "tags": {
+    "addr:block_number": "708",
+    "addr:city": "読谷村",
+    "addr:country": "JP",
+    "addr:county": "中頭郡",
+    "addr:housenumber": "6",
+    "addr:postcode": "904-0301",
+    "addr:province": "沖縄県",
+    "addr:quarter": "座喜味",
+    "alt_name": "読谷山城",
+    "barrier": "retaining_wall",
+    "castle_type": "shiro",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "historic": "castle",
+    "is_in:city": "Yomitan",
+    "is_in:country": "Japan",
+    "is_in:country_code": "JP",
+    "is_in:island": "Okinawa Island",
+    "is_in:iso_3166_2": "JP-47",
+    "is_in:province": "Okinawa Prefecture",
+    "name": "座喜味城",
+    "name:en": "Zakimi Castle",
+    "name:es": "Castillo Zakimi",
+    "name:fr": "Château de Zakimi",
+    "name:it": "Castello Zakimi",
+    "name:ja": "座喜味城",
+    "name:ja-Hira": "ざきみぐすく",
+    "name:ja_rm": "Zakimi-gusuku",
+    "name:vi": "Thành Zakimi",
+    "name:zh": "座喜味城",
+    "phone": "+81 98 958 3141",
+    "ref:whc": "972",
+    "ruins": "yes",
+    "whc:criteria": "(ii),(iii),(vi)",
+    "whc:inscription_date": "2000",
+    "wikidata": "Q2338956",
+    "wikipedia": "ja:座喜味城"
+  }
+},
+{
+  "type": "way",
+  "id": 545799263,
+  "center": {
+    "lat": 26.4065598,
+    "lon": 127.7419277
+  },
+  "tags": {
+    "amenity": "parking",
+    "fee": "no",
+    "name": "座喜味城跡駐車場"
+  }
+},
+{
+  "type": "way",
+  "id": 1340010531,
+  "center": {
+    "lat": 26.4094007,
+    "lon": 127.7413550
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "座喜味城跡公園"
+  }
+},
+{
+  "type": "way",
+  "id": 1343220873,
+  "center": {
+    "lat": 26.4063453,
+    "lon": 127.7433879
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "name": "座喜味城跡 南側駐車場"
+  }
+},
+{
+  "type": "relation",
+  "id": 5611228,
+  "center": {
+    "lat": 26.3116440,
+    "lon": 127.7583271
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "北谷公園",
+    "name:en": "Chatan Park",
+    "name:ja": "北谷公園",
+    "type": "multipolygon",
+    "wikidata": "Q11404088",
+    "wikipedia": "ja:北谷町運動公園"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1b1f24"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<title>Okinawa, 12–17 Dec 2026: every place, in pictures</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;-webkit-text-size-adjust:100%}
+/* stand-alone theme: the chat supplies these variables; opened as a file, the page carries its own (light or dark, after the system setting) */
+html.solo{--background:#ffffff;--foreground:#1a1c21;--muted:#f1f2f4;--muted-foreground:#5f6672;--card:#ffffff;--border:#dfe2e7;--chart-1:#d93a3a;--chart-2:#2a7fc9;--chart-3:#1f8f5f;--chart-4:#b7791f;--chart-5:#7c5cd6;--chart-6:#c2338a;--radius:8px;
+  background:var(--background);color:var(--foreground);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Hiragino Sans","Noto Sans JP",sans-serif;font-size:16px;line-height:1.5}
+html.solo body{background:var(--background);padding:0 2px env(safe-area-inset-bottom)}
+@media (prefers-color-scheme:dark){html.solo{--background:#14161a;--foreground:#eceef1;--muted:#1d2026;--muted-foreground:#a3a9b3;--card:#1b1e24;--border:#343943;--chart-2:#3b9de0;--chart-3:#3fb27f;--chart-4:#e0a539;--chart-5:#8b6fd8;--chart-6:#d967ad}}
+@media (min-width:900px){html.solo body{padding-left:12px;padding-right:12px}}
+.wrap{font-size:.92rem;line-height:1.5;color:var(--foreground);position:relative}
+h1{font-size:1.3rem;line-height:1.25;margin:.1em 0 .25em}
+.lead{color:var(--muted-foreground);margin:0 0 12px;font-size:.88rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:8px;margin:0 0 10px}
+.fact{padding:10px 12px;border-radius:10px;background:var(--card);font-size:.82rem;line-height:1.4}
+.fact b{display:block;font-size:.68rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted-foreground);margin-bottom:2px}
+.fact a{color:var(--foreground)}
+.howto{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.72rem;color:var(--muted-foreground);margin:0 0 6px}
+.howto i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle;background:var(--c)}
+.howto i.d{background:repeating-linear-gradient(90deg,var(--c) 0 3px,transparent 3px 6px)}
+.sticky{position:sticky;top:0;z-index:20;background:var(--background);padding:6px 0 4px;margin:0 0 4px}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px 2px 4px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;font:inherit;font-size:.8rem;line-height:1.15;padding:6px 12px;min-height:42px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);cursor:pointer;text-align:center}
+.tabs button small{display:block;font-size:.64rem;opacity:.85}
+.tabs button[aria-pressed="true"]{background:var(--foreground);color:var(--background);border-color:transparent}
+.day[hidden]{display:none}
+.dhead{margin:14px 0 2px;font-size:1.02rem}
+.dhead em{font-style:normal;font-size:.7rem;font-weight:600;letter-spacing:.04em;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--muted-foreground);vertical-align:2px;margin-left:6px}
+.dsum{color:var(--muted-foreground);margin:0 0 10px;font-size:.84rem}
+.dsum.omit{margin-top:-6px;padding-left:8px;border-left:2px solid var(--border)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.place{display:flex;flex-direction:column;border-radius:12px;overflow:hidden;background:var(--card)}
+.pics{position:relative;flex:0 0 auto;aspect-ratio:16/10;background:var(--muted);overflow:hidden}
+.pics.two{display:grid;grid-template-columns:1.9fr 1fr;grid-template-rows:100%;gap:2px}
+.pics .pic{display:block;position:relative;width:100%;height:100%;min-width:0;margin:0;padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden}
+.pics .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.pics .pic::after{content:"⤢";position:absolute;right:7px;top:7px;width:26px;height:26px;border-radius:50%;background:rgba(15,18,22,.55);color:#fff;font-size:.9rem;line-height:26px;text-align:center;pointer-events:none}
+.pics.two .pic:first-child::after{display:none}
+.nop1{height:100%;display:grid;place-items:center;background:var(--muted);color:var(--muted-foreground);font-size:2.2rem;font-weight:600;opacity:.8}
+.nop1 small{display:block;font-size:.7rem;font-weight:400;text-align:center}
+.body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin:0;font-size:.7rem;color:var(--muted-foreground)}
+.n{width:24px;height:24px;border-radius:50%;border:1.5px solid var(--foreground);display:grid;place-items:center;font-weight:600;color:var(--foreground);flex:none}
+.tm{font-variant-numeric:tabular-nums;color:var(--foreground)}
+h3{margin:0;font-size:.98rem;line-height:1.3}
+h3 a{color:var(--foreground);text-decoration:none;border-bottom:1px dotted var(--muted-foreground)}
+.txt{margin:0;font-size:.8rem;line-height:1.45;color:var(--muted-foreground)}
+.tip{margin:0;font-size:.76rem;padding-left:8px;border-left:2px solid var(--border);color:var(--muted-foreground)}
+.rides{display:flex;flex-direction:column;gap:6px}
+.ride{display:grid;grid-template-columns:auto 1fr;gap:2px 9px;align-items:center;padding:7px 9px;border-radius:9px;border:1px solid var(--border);background:var(--muted)}
+.rno{grid-row:1/5;align-self:start;font-weight:700;font-size:.88rem;line-height:1.15;color:var(--background);background:var(--chart-4);border-radius:7px;padding:6px 7px;max-width:7.2em;text-align:center;margin:auto 0}
+.rp{font-size:.74rem;color:var(--muted-foreground);line-height:1.35}
+.rp b{color:var(--foreground);font-weight:600}
+.rdest{font-size:.84rem;color:var(--foreground);line-height:1.3}
+.rdest span{color:var(--muted-foreground);font-size:.76rem;margin-left:5px}
+.rdest i{font-style:normal;color:var(--muted-foreground);font-size:.72rem;margin-left:6px}
+.rl{font-size:.76rem;color:var(--muted-foreground);font-variant-numeric:tabular-nums;line-height:1.35}
+.rl b{color:var(--foreground);font-weight:600}
+.credit{margin:0;font-size:.62rem;line-height:1.4;color:var(--muted-foreground)}
+.pnote{margin:0;font-size:.74rem;line-height:1.4}
+.credit a{color:inherit}
+details{margin:18px 0 6px;border-top:1px solid var(--border);padding-top:10px;font-size:.8rem}
+summary{cursor:pointer;font-weight:600;min-height:32px;padding:4px 0}
+details ul{padding-left:18px;margin:6px 0}
+details li{margin:5px 0;color:var(--muted-foreground)}
+details li b{color:var(--foreground)}
+details p{color:var(--muted-foreground)}
+.solo{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:var(--muted);font-size:.8rem;line-height:1.45;color:var(--muted-foreground)}
+.solo b{color:var(--foreground)}
+.know{color:var(--muted-foreground);font-size:.76rem;line-height:1.45;margin:4px 0 0}
+/* light box: full screen when the page is open on its own; anchored at the photo inside the chat frame */
+.lb{z-index:60}
+.lb[hidden]{display:none!important}
+.lb.fix{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(8,10,14,.97);display:flex;align-items:center;justify-content:center;padding:10px;padding-top:max(10px,env(safe-area-inset-top));padding-bottom:max(10px,env(safe-area-inset-bottom))}
+.lb.fix figure{position:relative;margin:0;max-width:100%;display:flex;flex-direction:column;align-items:center}
+.lb.fix img{max-width:100%;max-height:calc(100vh - 6.2rem);max-height:calc(100dvh - 6.2rem);width:auto;height:auto;object-fit:contain}
+.lb.anch{position:absolute;left:0;right:0}
+.lb-back{position:absolute;left:0;right:0;top:0;height:100%;background:rgba(8,10,14,.97)}
+.lb.anch figure{position:relative;margin:0;padding:0 10px}
+.lb img{display:block;width:100%;height:auto;border-radius:8px;background:#15181d;transition:opacity .15s}
+.lb .lb-z{max-width:100%;overflow:hidden}
+.lb.fix .lb-z{display:flex;justify-content:center;max-height:calc(100vh - 6.4rem);max-height:calc(100dvh - 6.4rem)}
+.lb.fix.zoomed .lb-z{width:100%;height:calc(100vh - 6.4rem);height:calc(100dvh - 6.4rem);display:block}
+.lb.fix.zoomed figure{width:100%}
+.lb.zoomed .lb-z{overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.lb.zoomed img{max-width:none;max-height:none}
+.lb img{cursor:zoom-in}.lb.zoomed img{cursor:zoom-out}
+.lb figcaption{background:#15181d;color:#e8eaee;border-radius:10px;padding:9px 12px;font-size:.8rem;line-height:1.4;display:flex;flex-direction:column;gap:2px;margin-top:6px;align-self:stretch}
+.lb figcaption b{font-size:.9rem;color:#fff}   /* the stand-alone theme colours every <b> dark; on the dark caption it must stay white */
+.lb figcaption a{color:inherit}
+.lb .cnt{position:absolute;right:60px;top:-34px;background:rgba(20,23,28,.9);color:#fff;border-radius:999px;padding:3px 10px;font-size:.74rem;font-variant-numeric:tabular-nums}
+.lb button{position:absolute;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,23,28,.88);color:#fff;font:inherit;font-size:1.45rem;line-height:1;cursor:pointer;display:grid;place-items:center;touch-action:manipulation}
+.lb .lb-x{right:6px;top:-46px}
+.lb .lb-p{left:10px;top:38%}
+.lb .lb-n{right:10px;top:38%}
+.lb .lb-p[hidden],.lb .lb-n[hidden]{display:none}
+
+/* phones (iOS Safari): taps react at once, photos do not pop up the long-press menu, a zoomed photo scrolls on its own,
+   and the page behind an open photo does not scroll or rubber-band */
+.pic,.tabs button,.lb button,.lb img{touch-action:manipulation}
+img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.lb .lb-z{touch-action:pan-y pinch-zoom}
+.lb.zoomed .lb-z,.lb.zoomed img{touch-action:pan-x pan-y pinch-zoom}
+.lb .lb-back{overscroll-behavior:contain}
+html.lock{overflow:hidden}
+html.lock body{position:fixed;left:0;right:0;width:100%}    /* the page keeps its own height: only the scrolling is frozen */
+@media (max-width:640px){.grid{grid-template-columns:1fr}.dhead{margin-top:10px}.body{padding:10px 11px 11px}.lead{font-size:.84rem}h1{font-size:1.18rem}}
+/* a day with two plans shows one at a time: this switch chooses which */
+.pbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 2px;font-size:.78rem;color:var(--muted-foreground)}
+.pbar>span{flex:1 1 100%}
+.pbar button{flex:1 1 0;font:inherit;font-size:.82rem;line-height:1.15;padding:7px 10px;min-height:44px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);cursor:pointer;text-align:left}
+.pbar button[aria-pressed="true"]{background:var(--foreground);color:var(--background);border-color:transparent}
+.pbar[hidden]{display:none!important}
+.rno small{display:block;font-size:.62rem;font-weight:500;line-height:1.1;margin-top:2px}
+.rdest .say{display:block;margin:2px 0 0}
+.rl .say{font-style:normal}
+/* phones: the photos of a card are a strip to swipe with a finger, one at a time, the next one showing at the right edge; a tap still enlarges */
+@media (max-width:640px){
+.pics{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;gap:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.pics::-webkit-scrollbar{display:none}
+.pics.two,.pics.three{display:flex;gap:6px}
+.pics.two .pic:nth-child(2){display:block}
+.pics.two .pic:first-child::after,.pics.three .pic:first-child::after{display:block}
+.pics .pic{flex:0 0 86%;height:100%;scroll-snap-align:start}
+.pics::after{content:'';flex:0 0 calc(14% - 4px);background:var(--card)}
+.pics .pic img{height:100%}
+.ph{position:relative;flex:0 0 auto}
+.dots{position:absolute;left:0;right:0;bottom:7px;display:flex;justify-content:center;gap:5px;pointer-events:none}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.5);box-shadow:0 0 3px rgba(0,0,0,.45)}
+.dots i.on{background:#fff}
+}
+@media (min-width:641px){.pics.three{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:100%;gap:2px}.pics.three .pic:first-child::after{display:none}.dots{display:none}}
+__PHR_CSS__
+/* a finger, not a mouse (phones, tablets): every control at least 44 px high */
+@media (pointer:coarse){.tabs button{min-height:44px}.wrap>details>summary{min-height:44px;padding:13px 0}.credit a{display:inline-block;padding:7px 0;margin:-7px 0}}</style></head>
+<body>
+<div class="wrap">
+<h1>Okinawa without a car, Sat 12 – Thu 17 Dec 2026: every place, in pictures</h1>
+<p class="lead">__TRIP__ Pick a day, step through its stops and tap any photo to see it larger. Every place name opens the place’s own Google Maps page, with the Japanese name in brackets so you recognise it on signs; every bus and monorail step shows the destination to look for, the fare and how to pay it.</p>
+<div class="facts">
+  <div class="fact"><b>Flight in</b><span>Sat 12 Dec 2026, lands 19:20 · monorail to Makishi, checked in by about 21:00</span></div>
+  <div class="fact"><b>Flight out</b><span>Thu 17 Dec 2026, 20:15 · monorail at about 17:00, at the airport about 17:40</span></div>
+  <div class="fact"><b>You stay</b><span><a href="__CONDO__" target="_blank">Condominio Makishi Annesso（コンドミニオ マキシ アネッソ） ↗</a><br>2 min from Makishi station, on Kokusai-dori · no front desk: check in at the main building, 3 min away, until 23:00</span></div>
+  <div class="fact"><b>Travelling alone</b><span>Every price is for one person · no single supplement · counters and single seats everywhere</span></div>
+</div>
+<p class="howto"><span>How you get there:</span>__LEGEND__</p>
+<p class="howto"><span>By every name:</span><span><i class="ic">__ICO_COPY__</i>copies the name, English and Japanese</span><span><i class="ic">__ICO_NAV__</i>opens Google Maps from where you are</span></p>
+<div class="sticky"><nav class="tabs" aria-label="Days"><button type="button" data-f="all">All days</button>__TABS__</nav></div>
+__CARDS__
+<details open><summary>Book these now</summary>
+<ul>
+__BOOK__
+</ul></details>
+__PHRASEBOOK__
+<details><summary>Travelling alone, where you stay, and good to know</summary>
+<p class="solo"><b>Solo.</b> __SOLO__</p>
+<ul>
+__KNOW__
+</ul>
+<p>__STAY__</p></details>
+</div>
+<div class="lb fix" id="lb" hidden role="dialog" aria-label="Photo"><div class="lb-back"></div>
+<figure><div class="lb-z" id="lbz"><img id="lbimg" alt=""></div><figcaption id="lbcap"></figcaption><span class="cnt" id="lbcnt"></span><button type="button" class="lb-x" id="lbx" aria-label="Close">✕</button><button type="button" class="lb-p" id="lbp" aria-label="Previous photo">‹</button><button type="button" class="lb-n" id="lbn" aria-label="Next photo">›</button></figure></div>
+<script>
+__GAL__
+</script>
+<script>
+(function(){
+if(!getComputedStyle(document.documentElement).getPropertyValue('--card').trim()){document.documentElement.className+=' solo';if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)document.querySelector('meta[name=theme-color]').setAttribute('content','#14161a');}
+var bar=document.querySelector('.tabs'),tabs=[].slice.call(bar.querySelectorAll('button')),secs=[].slice.call(document.querySelectorAll('.day')),pbars=[].slice.call(document.querySelectorAll('.pbar')),plan={};
+function show(f){for(var i=0;i<secs.length;i++){var d=secs[i].getAttribute('data-day');secs[i].hidden=!(f==='all'||d===f)||(secs[i].getAttribute('data-plan')==='b'?plan[d]!=='b':plan[d]==='b');}   /* a day with two plans shows the chosen one only */
+  for(var j=0;j<tabs.length;j++){tabs[j].setAttribute('aria-pressed',tabs[j].getAttribute('data-f')===f?'true':'false');}
+  for(var k=0;k<pbars.length;k++){pbars[k].hidden=!(f==='all'||pbars[k].getAttribute('data-day')===f);}}
+function pick(t){show(t.getAttribute('data-f'));try{bar.scrollLeft=t.offsetLeft-(bar.clientWidth-t.offsetWidth)/2;}catch(e){}}
+tabs.forEach(function(t){t.addEventListener('click',function(){pick(t);});});
+pbars.forEach(function(b){b.querySelectorAll('button').forEach(function(x){x.addEventListener('click',function(){plan[b.getAttribute('data-day')]=x.getAttribute('data-p');[].forEach.call(b.querySelectorAll('button'),function(y){y.setAttribute('aria-pressed',y===x?'true':'false');});var f=(tabs.filter(function(t){return t.getAttribute('aria-pressed')==='true';})[0]||tabs[0]).getAttribute('data-f');show(f);if(b.scrollIntoView)b.scrollIntoView({block:'nearest'});});});});
+/* the photos of a card: on a phone a strip to swipe; the dots say which photo is in view, and a swipe does not count as a tap */
+(function(){function strip(p){var n=p.querySelectorAll('.pic').length;if(n<2||p.parentNode.classList.contains('ph'))return;var w=document.createElement('div');w.className='ph';p.parentNode.insertBefore(w,p);w.appendChild(p);var d=document.createElement('div');d.className='dots';for(var i=0;i<n;i++)d.appendChild(document.createElement('i'));w.appendChild(d);var t=0;
+  function up(){t=0;var f=p.querySelector('.pic'),i=Math.min(d.children.length-1,Math.round(p.scrollLeft/(f.offsetWidth+6))),L=d.children;for(var k=0;k<L.length;k++)L[k].className=k===i?'on':'';}
+  p.addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(up);});up();}
+  document.querySelectorAll('.pics').forEach(strip);
+  var sx=0,sy=0;document.addEventListener('pointerdown',function(e){sx=e.clientX;sy=e.clientY;},true);
+  document.addEventListener('click',function(e){var c=e.target.closest?e.target.closest('.pic'):null;if(!c)return;if(Math.abs(e.clientX-sx)>12||Math.abs(e.clientY-sy)>12){e.stopPropagation();e.preventDefault();}},true);
+})();
+(function(){var t0=new Date(2026,11,12).getTime(),n=new Date(),d=Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate()).getTime()-t0)/864e5),hit=null;tabs.forEach(function(t){if(t.getAttribute('data-f')===String(d+1))hit=t;});if(hit)pick(hit);else show('1');})();
+/* light box */
+var GAL=window.GAL||[],pics=[].slice.call(document.querySelectorAll('.pic[data-i]')),lb=document.getElementById('lb'),img=document.getElementById('lbimg'),lbz=document.getElementById('lbz'),cap=document.getElementById('lbcap'),cnt=document.getElementById('lbcnt'),cur=-1,fix=window.self===window.top;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+lb.className=fix?'lb fix':'lb anch';
+pics.forEach(function(p){var g=GAL[+p.getAttribute('data-i')],im=p.querySelector('img');if(g&&g.f&&im&&!im.getAttribute('src'))im.src=g.f;});
+document.getElementById('lbp').hidden=document.getElementById('lbn').hidden=pics.length<2;cnt.hidden=pics.length<2;
+function put(i){cur=(i+pics.length)%pics.length;var g=GAL[+pics[cur].getAttribute('data-i')]||{};lb.classList.remove('zoomed');img.style.width='';lbz.scrollLeft=lbz.scrollTop=0;img.style.opacity=.25;img.onload=function(){img.style.opacity=1;};img.src=g.f||'';img.alt=g.t||'';
+  var card=pics[cur].closest('.place')||{},h=card.querySelector?(card.querySelector('h3 a,h3 .t')||card.querySelector('h3')):null,all=card.querySelectorAll?card.querySelectorAll('.pic'):[],idx=[].indexOf.call(all,pics[cur]),cr=card.querySelectorAll?card.querySelectorAll('.credit a'):[],a=cr.length?cr[idx%cr.length]:null,note=g.n||(card.querySelector&&card.querySelector('.pnote')?card.querySelector('.pnote').textContent:'');
+  cap.innerHTML='<b>'+esc(g.t||(h?h.textContent:''))+'</b>'+(note?'<span>'+esc(note)+'</span>':'')+(a?'<span>Photo: <a href="'+esc(a.getAttribute('href'))+'" target="_blank">'+esc(a.textContent)+'</a></span>':'')+(g.z?'<span><a href="'+esc(g.z)+'" target="_blank">Open the full-size photo ↗</a> (pinch to zoom there)</span>':'');
+  cnt.textContent=(cur+1)+' / '+pics.length;
+  if(!fix){var r=pics[cur].getBoundingClientRect(),top=Math.max(0,r.top+window.pageYOffset-10),h=Math.max(document.documentElement.scrollHeight,document.body.scrollHeight);lb.style.top=top+'px';lb.querySelector('.lb-back').style.top=(-top-10)+'px';lb.querySelector('.lb-back').style.height=(h+20)+'px';}}
+var lockY=null;
+function lock(){if(lockY!==null)return;lockY=window.pageYOffset;document.documentElement.classList.add('lock');document.body.style.top=-lockY+'px';}   /* keeps the page still behind the photo */
+function unlock(){if(lockY===null)return;document.documentElement.classList.remove('lock');document.body.style.top='';window.scrollTo(0,lockY);lockY=null;}
+function open(i){put(i);lock();lb.hidden=false;}
+function shut(){lb.hidden=true;img.removeAttribute('src');unlock();}
+function zoomAt(e){if(lb.hidden)return;var kx=(e.clientX-img.getBoundingClientRect().left)/img.getBoundingClientRect().width,ky=(e.clientY-img.getBoundingClientRect().top)/img.getBoundingClientRect().height,on=!lb.classList.contains('zoomed');lb.classList.toggle('zoomed',on);
+  if(on){img.style.width=Math.round(Math.max(lbz.clientWidth*2.5,img.naturalWidth||0))+'px';var zr=lbz.getBoundingClientRect(),r2=img.getBoundingClientRect();lbz.scrollLeft=kx*r2.width-(e.clientX-zr.left);lbz.scrollTop=ky*r2.height-(e.clientY-zr.top);}else{img.style.width='';lbz.scrollLeft=lbz.scrollTop=0;}}
+img.addEventListener('click',function(e){e.stopPropagation();zoomAt(e);});
+pics.forEach(function(p,i){p.addEventListener('click',function(){open(i);});});
+lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('lb-back')||e.target===lbz&&!lb.classList.contains('zoomed'))shut();});
+document.getElementById('lbx').addEventListener('click',function(e){e.stopPropagation();shut();});
+document.getElementById('lbp').addEventListener('click',function(e){e.stopPropagation();put(cur-1);});
+document.getElementById('lbn').addEventListener('click',function(e){e.stopPropagation();put(cur+1);});
+document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')shut();else if(e.key==='ArrowLeft')put(cur-1);else if(e.key==='ArrowRight')put(cur+1);});
+var sx=null,sy=0;img.addEventListener('pointerdown',function(e){sx=e.clientX;sy=e.clientY;});img.addEventListener('pointercancel',function(){sx=null;});
+img.addEventListener('pointerup',function(e){if(sx===null)return;var dx=e.clientX-sx,dy=e.clientY-sy;sx=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.5&&!lb.classList.contains('zoomed'))put(cur+(dx<0?1:-1));});
+})();
+</script>
+__PHR_HTML__
+__PHR_DATA__
+<script>
+__PHR_JS__</script>
+</body></html>

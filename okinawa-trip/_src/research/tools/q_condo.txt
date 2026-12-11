@@ -1,0 +1,6 @@
+[out:json][timeout:60];
+(
+  nwr["name"~"アネッソ|マキシ"](26.20,127.68,26.23,127.71);
+  nwr["tourism"~"apartment|guest_house"](around:250,26.2171925,127.6925906);
+);
+out center tags;

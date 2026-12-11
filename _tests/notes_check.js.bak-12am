@@ -1,0 +1,81 @@
+// 11–12 Dec 2026: the guide's notes (.tg) on the three pages, the bare phrase shells of the chat page, and (12 Dec) the photo strip to
+// swipe on a phone and the switch between the two plans of a day. WebKit, iPhone 13.  run: node notes_check.js
+const { open, shot } = require('./iphone.js');
+const fs = require('fs');
+const W = '/private/var/folders/tw/y0t1g0ks5snfdktp2dt1fjzr0000gn/T/opencode/trip/pw/';
+const CHAT = W + '../chat/okinawa-places.chat.html';
+const r = {};
+const audit = () => { const L = [...document.querySelectorAll('.tg')]; return { blocks: L.length, cards: document.querySelectorAll('article.place').length,
+  li: L.reduce((a, x) => a + x.querySelectorAll('li').length, 0), boldLeads: L.reduce((a, x) => a + x.querySelectorAll('li b').length, 0),
+  withHook: L.filter(x => x.querySelector('.tg-s') && x.querySelector('.tg-s').textContent.length > 20).length,
+  label: L.length ? getComputedStyle(L[0].querySelector('ul'), '::before').content : '', font: L.length ? getComputedStyle(L[0]).fontSize : '',
+  hookWeight: L.length ? getComputedStyle(L[0].querySelector('.tg-s')).fontWeight : '', overflowing: L.filter(x => x.scrollWidth > x.clientWidth + 1).length,
+  hidden: L.filter(x => x.getBoundingClientRect().height === 0).length, docW: document.documentElement.scrollWidth, w: innerWidth,
+  afterTxt: L.filter(x => x.previousElementSibling && x.previousElementSibling.classList.contains('txt')).length,
+  contrast: (() => { const lum = c => { const m = (c.match(/[\d.]+/g) || [0, 0, 0]).map(Number), f = v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }; return 0.2126 * f(m[0]) + 0.7152 * f(m[1]) + 0.0722 * f(m[2]); };
+    const bgOf = e => { while (e) { const m = (getComputedStyle(e).backgroundColor.match(/[\d.]+/g) || []).map(Number); if (m.length >= 3 && (m.length < 4 || m[3] > 0.2)) return getComputedStyle(e).backgroundColor; e = e.parentElement; } return 'rgb(255,255,255)'; };
+    const V = L.filter(x => x.getBoundingClientRect().height > 0); if (!V.length) return null; let out = 99; V.forEach(x => { const bg = lum(bgOf(x)); [x.querySelector('.tg-s'), x.querySelector('li'), x.querySelector('li b')].forEach(e => { if (!e) return; const a = lum(getComputedStyle(e).color), c = (Math.max(a, bg) + 0.05) / (Math.min(a, bg) + 0.05); if (c < out) out = c; }); }); return Math.round(out * 10) / 10; })(),
+  boxBg: L.length ? getComputedStyle(L[0]).backgroundColor : '', fontSize: L.length ? getComputedStyle(L[0].querySelector('li')).fontSize : '', liColor: L.length ? getComputedStyle(L[0].querySelector('li')).color : '', leadColor: L.length ? getComputedStyle(L[0].querySelector('li b')).color : '',
+  say: document.querySelectorAll('.rdest .say').length, rides: document.querySelectorAll('.ride').length, badgesWithSpelling: document.querySelectorAll('.rno small').length }; };
+const strips = () => { const S = [...document.querySelectorAll('.pics')].filter(p => p.querySelectorAll('.pic').length > 1); return { strips: S.length, wrapped: S.filter(p => p.parentNode.classList.contains('ph')).length,
+  dotsOk: S.filter(p => p.parentNode.querySelectorAll('.dots i').length === p.querySelectorAll('.pic').length).length, scrollable: S.filter(p => p.scrollWidth > p.clientWidth + 20).length,
+  flex: S.filter(p => getComputedStyle(p).display === 'flex').length, firstOn: S.filter(p => p.parentNode.querySelector('.dots i.on') === p.parentNode.querySelectorAll('.dots i')[0]).length,
+  photos: document.querySelectorAll('.pic').length, three: document.querySelectorAll('.pics.three').length, overflowX: S.filter(p => getComputedStyle(p).overflowX).length }; };
+// the photo strip and the switch of plans, on a page or inside the frame of the chat
+async function extras(ctx, tag, screenshot) {
+  const out = { stripsAtLoad: await ctx.evaluate(strips) };
+  await ctx.evaluate(() => { document.querySelector('.tabs button[data-f="4"]').click(); }); await ctx.waitForTimeout(500);
+  out.planA = await ctx.evaluate(() => { const a = document.querySelector('section[data-day="4"][data-plan="a"]'), b = document.querySelector('section[data-day="4"][data-plan="b"]'), bar = document.querySelector('.pbar'); return { aShown: !a.hidden, bShown: !b.hidden, barShown: !bar.hidden, barText: bar.textContent.slice(0, 90), pressed: [...bar.querySelectorAll('button')].map(x => x.getAttribute('aria-pressed')).join(','), barH: Math.round(bar.querySelector('button').getBoundingClientRect().height) }; });
+  await ctx.evaluate(() => document.querySelector('.pbar button[data-p="b"]').click()); await ctx.waitForTimeout(400);
+  out.planB = await ctx.evaluate(() => { const a = document.querySelector('section[data-day="4"][data-plan="a"]'), b = document.querySelector('section[data-day="4"][data-plan="b"]'); return { aShown: !a.hidden, bShown: !b.hidden, pressed: [...document.querySelectorAll('.pbar button')].map(x => x.getAttribute('aria-pressed')).join(','), cardsShown: [...document.querySelectorAll('article.place')].filter(c => c.getBoundingClientRect().height > 0).length }; });
+  await ctx.evaluate(() => { document.querySelector('.tabs button[data-f="all"]').click(); }); await ctx.waitForTimeout(300);
+  out.allDays = await ctx.evaluate(() => { const a = document.querySelector('section[data-day="4"][data-plan="a"]'), b = document.querySelector('section[data-day="4"][data-plan="b"]'); return { aShown: !a.hidden, bShown: !b.hidden, barShown: !document.querySelector('.pbar').hidden }; });
+  await ctx.evaluate(() => { document.querySelector('.pbar button[data-p="a"]').click(); document.querySelector('.tabs button[data-f="4"]').click(); }); await ctx.waitForTimeout(400);
+  // the strip: the second photo comes into view by a swipe (a scroll), the dots follow, and a tap on the photo in view opens that photo
+  out.swipe = await ctx.evaluate(async () => { const p = [...document.querySelectorAll('section[data-day="4"][data-plan="a"] .pics')].find(x => x.querySelectorAll('.pic').length > 1 && x.closest('article').getBoundingClientRect().height > 0); p.scrollIntoView({ block: 'center' }); const f = p.querySelector('.pic'); p.scrollTo({ left: f.offsetWidth + 6, behavior: 'instant' }); await new Promise(res => setTimeout(res, 500));
+    const on = [...p.parentNode.querySelectorAll('.dots i')].findIndex(x => x.className === 'on'); const data = p.querySelectorAll('.pic')[1].getAttribute('data-i'); return { pics: p.querySelectorAll('.pic').length, scrollLeft: Math.round(p.scrollLeft), slide: Math.round(f.offsetWidth), on, secondData: data }; });
+  if (screenshot) await screenshot(tag + '_strip');
+  const vis = await ctx.evaluate(() => { const p = [...document.querySelectorAll('section[data-day="4"][data-plan="a"] .pics')].find(x => x.querySelectorAll('.pic').length > 1); const b = p.getBoundingClientRect(); return { x: b.left + b.width * 1.45, y: b.top + b.height / 2 }; });
+  const lbOpen = await ctx.evaluate(() => { const l = document.getElementById('lb'); return l.hidden ? null : document.getElementById('lbcnt').textContent; });
+  out.lightboxAfterSwipe = lbOpen;      // a scroll by itself opens nothing
+  await ctx.evaluate(() => document.getElementById('lbx').click());
+  return out;
+}
+(async () => {
+  { // the saved guide
+    const { browser, page, logs } = await open('okinawa-places.html', { wait: 6000 });
+    r.saved = await page.evaluate(audit);
+    r.savedX = await extras(page, 's1', (n) => shot(page, n)); r.savedX.lightboxAfterSwipe = undefined;
+    await page.evaluate(() => { document.querySelector('.tabs button[data-f="3"]').click(); }); await page.waitForTimeout(400);
+    await page.evaluate(() => { const t = document.querySelectorAll('section[data-day="3"] .tg')[0]; window.scrollTo(0, t.getBoundingClientRect().top + scrollY - 150); }); await page.waitForTimeout(400);
+    r.logsSaved = logs.slice(0, 5); await browser.close(); }
+  { // the chat copy, inside a frame the way the chat shows it
+    fs.writeFileSync(W + 'wrap.html', '<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0;background:#eef1f5}iframe{display:block;width:390px;height:9000px;border:0}</style></head><body><iframe src="file://' + CHAT + '"></iframe></body></html>');
+    const b = await (require('playwright').webkit).launch(); const ctx = await b.newContext({ ...require('playwright').devices['iPhone 13'], deviceScaleFactor: 1 }); const p = await ctx.newPage(); const L = [];
+    p.on('pageerror', e => L.push('PAGEERROR ' + String(e).slice(0, 160)));
+    await p.goto('file://' + W + 'wrap.html', { waitUntil: 'load' }); await p.waitForTimeout(8000);
+    const f = p.frames()[1];
+    r.chat = await f.evaluate(audit);
+    r.chat.shells = await f.evaluate(() => { const Q = [...document.querySelectorAll('details.phr')]; return { n: Q.length, bare: Q.filter(d => !d.querySelector('summary')).length, noBody: Q.filter(d => !d.querySelector('.phr-l')).length, counts: Q.slice(0, 5).map(d => d.querySelector('summary').textContent) }; });
+    r.chat.labels = await f.evaluate(() => { const B = [...document.querySelectorAll('.ib')]; return { n: B.length, named: B.filter(x => x.getAttribute('aria-label')).length, copy: B.filter(x => x.classList.contains('cp') && x.getAttribute('aria-label') === 'Copy the name').length }; });
+    r.chatX = await extras(f, 'c1', async (n) => { await f.evaluate(() => { const p = [...document.querySelectorAll('section[data-day="4"][data-plan="a"] .pics')].find(x => x.querySelectorAll('.pic').length > 1); p.scrollIntoView({ block: 'center' }); }); await p.waitForTimeout(400); await p.screenshot({ path: W + 'c1_chat_strip.png' }); }); r.chatX.lightboxAfterSwipe = undefined;
+    await f.evaluate(() => { document.querySelector('.tabs button[data-f="2"]').click(); }); await p.waitForTimeout(400);
+    const ph = (await f.$$('section[data-day="2"] details.phr'))[1]; await (await ph.$('summary')).tap(); await p.waitForTimeout(600);
+    r.chat.phr = await ph.evaluate(d => ({ open: d.open, rows: d.querySelectorAll('.phr-i').length, first: d.querySelector('.phr-i').textContent.slice(0, 30), summaryH: Math.round(d.querySelector('summary').getBoundingClientRect().height) }));
+    await ph.evaluate(d => { d.open = false; });
+    // a real tap on a photo of a strip opens that photo, numbered as it comes in the page
+    await f.evaluate(() => { document.querySelector('.tabs button[data-f="4"]').click(); }); await p.waitForTimeout(400);
+    const first = (await f.$$('section[data-day="4"][data-plan="a"] .pics.two .pic'))[0]; await first.scrollIntoViewIfNeeded(); await p.waitForTimeout(300); await first.tap(); await p.waitForTimeout(700);
+    r.chat.tap = await f.evaluate(() => ({ open: !document.getElementById('lb').hidden, cnt: document.getElementById('lbcnt').textContent, cap: document.getElementById('lbcap').textContent.slice(0, 40) }));
+    await f.evaluate(() => document.getElementById('lbx').click());
+    r.chat.errors = L; await b.close(); }
+  { // the live map
+    const { browser, page, logs } = await open('okinawa-itinerary-live.html', { wait: 11000 });
+    const tabs = await page.$$('#tabs .tab, #tabs button'); for (const tb of tabs) { if ((await tb.textContent()).trim().startsWith('Day 5')) { await tb.tap(); break; } } await page.waitForTimeout(2200);
+    const out = [];
+    for (let i = 0; i < 5; i++) { out.push(await page.evaluate(() => { const g = document.getElementById('stg'); return { title: ((document.querySelector('#stitle a') || document.querySelector('#stitle .t') || {}).textContent || '').slice(0, 28), hidden: g.hidden, li: g.querySelectorAll('li').length, hook: ((g.querySelector('.tg-s') || {}).textContent || '').slice(0, 34), h: Math.round(g.getBoundingClientRect().height), overflow: document.documentElement.scrollWidth > innerWidth + 1 }; }));
+      const nx = await page.$('#mnext'); if (!nx || await nx.evaluate(x => x.disabled)) break; await nx.tap(); await page.waitForTimeout(2200); }
+    r.live = out; r.liveSay = await page.evaluate(() => ({ say: document.querySelectorAll('.rdest .say').length, badges: document.querySelectorAll('.rno small').length })); r.logsLive = logs.filter(l => !/Image "/.test(l) && !/Expected value/.test(l)).slice(0, 5);
+    await browser.close(); }
+  console.log(JSON.stringify(r));
+})().catch(e => { console.error('ERR', e.message); console.log(JSON.stringify(r)); process.exit(1); });
