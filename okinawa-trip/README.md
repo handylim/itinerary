@@ -134,7 +134,7 @@ Days 2, 4 and 6 have about 8 km of walking between stops each (about 10 km with 
 The destination sign is what to look for on the front of the bus (and what to type into Google Maps if your bus number does not turn up). Take a ticket when you board outside central Naha and pay the driver when you get off. How you can pay depends on the bus (see “Paying” below): cash works everywhere, but the fare box gives no change. The last column says how each fare can be paid; the same line stands on every ride card of the pages.
 
 | Day | Bus | Destination sign | Board | Get off | Leaves → arrives | Fare | How you pay |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Mon 14 Dec | Yanbaru Express Bus, 空港線 | 美ら海水族館・運天港 (Unten Port via the aquarium) | 県庁北口 Kenchō-kitaguchi, in front of Palette Kumoji | 記念公園前 Kinen-Koen-mae | 08:40 → 10:45 (also 06:40, 10:20, 11:40) | ¥1,900 | Card by touch (credit cards), Suica or PASMO, or cash; paid to the driver when you board |
 | Mon 14 Dec | Yanbaru Express Bus | 那覇空港 (Naha Airport) | 記念公園前 (the stop on the park side of the road) | 古島駅前 Furujima (then the monorail to Makishi) | 17:15 → 19:12 (last bus; before it 15:15 and 16:15 → 18:12) | ¥1,900 | Card by touch (credit cards), Suica or PASMO, or cash; paid to the driver when you board |
 | Tue 15 Dec | 29 (喜名経由) | 読谷バスターミナル Yomitan Bus Terminal | 牧志 Makishi, outside the door | 座喜味 Zakimi | 07:48 → 09:12 (the only morning bus via Zakimi) | ¥1,180 | Exact cash, or card by touch when you board and again when you get off · the ¥1,000 note goes in through the driver's separate slot |

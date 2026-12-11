@@ -6,7 +6,8 @@ const { webkit, devices } = require('playwright');
 const HOME = '/Users/handy/.config/openchamber/chats/2026-11-28/session-38f6e8b3-406e-491d-9fcc-f03a9e0d353a/';
 const base = (process.argv[2] || 'file://' + HOME).replace(/\/?$/, '/');
 const PAGES = ['index.html', 'okinawa-trip/okinawa-places.html', 'okinawa-trip/okinawa-itinerary.html', 'okinawa-trip/okinawa-itinerary-live.html',
-               'okinawa/okinawa-city-center.html', 'okinawa/naha-city-center-map.html'];
+               'okinawa-trip/THINGS-TO-REMEMBER.html', 'okinawa-trip/okinawa-itinerary-text.html', 'okinawa-trip/README.html', 'okinawa-trip/VERIFICATION.html',
+               'okinawa/okinawa-city-center.html', 'okinawa/naha-city-center-map.html', 'okinawa/README.html'];
 const r = { base, pages: {} };
 
 (async () => {

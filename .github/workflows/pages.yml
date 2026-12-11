@@ -23,11 +23,17 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Gather the pages (the sources, the test notes and git's own files stay out)
+      - name: Gather the pages (the sources, the test notes, the tools and git's own files stay out)
         run: |
           mkdir -p site
-          rsync -a --exclude .git --exclude .github --exclude .DS_Store --exclude _src --exclude _tests ./ site/
+          rsync -a --exclude .git --exclude .github --exclude .DS_Store --exclude _src --exclude _tests --exclude tools ./ site/
           touch site/.nojekyll
+
+      - name: Render the notes as web pages (what to remember, the plan as text, the notes, what was checked)
+        run: |
+          python3 -m venv venv
+          venv/bin/pip install --quiet 'markdown>=3.6,<4'
+          venv/bin/python tools/md2html.py site
 
       - uses: actions/configure-pages@v6
 
